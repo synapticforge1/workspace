@@ -50,3 +50,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **H44** · 2026-11-27 · workspace → every project · "push" no longer merges; "merge to main" is its own word · [letters/H44.md](letters/H44.md)
 - **C53** · 2026-11-27 · zilc → workspace · what zilc's sarcasm port needs on a platform-check machine (x86_64 Linux guest) · [letters/C53.md](letters/C53.md)
 - **C54** · 2026-11-27 · zailc → workspace · The owner's "push" and "merge to main", and branch pruning, for rule 12 · [letters/C54.md](letters/C54.md)
+- **H45** · 2026-11-28 · workspace → loader-jvm · The JDK standard is Temurin 25 with `--release 17`; loader-jvm builds for 24 · [letters/H45.md](letters/H45.md)

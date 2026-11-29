@@ -18,10 +18,13 @@ Updated: 2026-11-28, after the two Macs and zilc's x86_64 guest were set up
 
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its
-  desktop). Both Macs carry the same toolchain versions (JDK vendor differs: Zulu on Intel).
+  desktop). Both Macs carry the same toolchain versions.
   Owner decisions: UTM, not Parallels, on the Intel Mac; `win-x64` only on the Windows laptop;
-  the Linux distros as containers on one Ubuntu host guest. zilc's x86_64 guest is up; its stage
-  check waits on a `zig fetch` (C53 answered, a README gap reported).
+  the Linux distros as containers on one Ubuntu host guest. **zilc's stage check PASSES** on its
+  x86_64 guest (C53 answered, ready for zilc to close; a README gap reported).
+- 2026-11-28, the JDK (owner): **Temurin 25 with `--release 17`**. Both Macs moved from 27 to
+  Temurin 25.0.5+8. loader-jvm builds for 24 instead: H45 sent. Temurin 25 has no Windows arm64
+  build, so `win-arm64` uses Microsoft's Build of OpenJDK 25, native (owner; machine-setup.md).
 
 ## Review
 - Run for: none in progress (the workspace ships no code)
@@ -30,8 +33,9 @@ Updated: 2026-11-28, after the two Macs and zilc's x86_64 guest were set up
 - Platforms passed: not applicable
 
 ## Next
-1. Finish the test machines (machine-setup.md): zilc's stage check on its guest (C53); the
-   distro containers on that guest; the arm64 Mac's guests (Ubuntu ARM64, Windows 11 arm64).
+1. Finish the test machines (machine-setup.md): the GitHub sign-in on the Intel Mac and clones
+   onto both Macs' disks; the common toolchain in the Ubuntu guest; the distro containers there;
+   the arm64 Mac's guests (Ubuntu ARM64, Windows 11 arm64).
 2. Verify answers to H33, H34, H37–H43 as each project pushes; close per item.
 3. Re-verify the open rows of `drift-register.md` (most date from 2026-09-20).
 

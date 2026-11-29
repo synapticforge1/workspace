@@ -98,12 +98,27 @@ Set up 2026-11-27 (owner and workspace). Names, addresses and accounts are in `c
   10), Node LTS lines, Deno, Rust (nightly, with the wasm targets), Zig (0.17.1; zilc pins
   0.15.2), Go, the JDK, Kotlin, .NET, Dart, V, pixi, and the oracles (wabt, wasm-tools, wasmtime).
   The dev machine's exact list is in `cmem/local/environment.md`.
+- **The JDK is Temurin 25, and builds emit `--release 17`** (owner, 2026-11-28: "We were
+  specifically using Temurin jdk 25 with a --release17 for maximum compatibility"). The version is
+  loader-jvm's release-workflow pin, **25.0.5+8**, sha256-checked against Adoptium's API and the
+  release's `.sha256.txt`. Not whatever JDK a machine already has: the test Macs were first given
+  27 by copying the dev machine, which was wrong. On a Mac it installs user-level into
+  `~/Library/Java/JavaVirtualMachines/temurin-25.jdk` (`java_home` finds it, no admin password),
+  with `JAVA_HOME` in `~/.zshenv`. Temurin 25 has Intel Mac builds; 27 has none. loader-jvm itself
+  still targets 24 (letter H45). A guest never shares its host's JDK; each installs its own.
+  **Measured gap, 2026-11-28: Temurin 25 ships no Windows arm64 build** (Adoptium's API: none for
+  25 or 27; 21 has one). Scoop's `temurin25-jdk` installs the x64 build there, which Windows runs
+  emulated, so a result from it is not native. **`win-arm64` therefore uses Microsoft's Build of
+  OpenJDK 25, native** (owner, 2026-11-28: agreed "as long as there aren't any licensing issues";
+  checked: GPL-2.0 with the Classpath Exception, the same as Temurin, from the JDK's own
+  `legal/java.base` files and Scoop's manifest). Install: `scoop install java/microsoft-lts-jdk`
+  (25.0.5.1-1, `arm64` entry), then `scoop hold microsoft-lts-jdk` so it stays on 25 when the
+  next LTS arrives. That guest's JVM result names the vendor: Microsoft.
 - **On an Intel Mac, no Homebrew** (its installer refused, 2026-11-27). Every toolchain installs
   user-level from its own release archive into `~/tools` (links in `~/tools/bin`, `PATH` and
-  `JAVA_HOME` in `~/.zshenv`); no admin password is needed. Measured gaps for Intel Macs
-  (2026-11-28): **Temurin 27 ships no Intel Mac build**, so the JDK there is Azul Zulu at the same
-  version (a JVM result names the vendor); **wabt ships no Intel Mac build**, so it is built from
-  its release tag with CMake's own archive. The script used is in `cmem/local/environment.md`.
+  `JAVA_HOME` in `~/.zshenv`); no admin password is needed. Measured gap for Intel Macs
+  (2026-11-28): **wabt ships no Intel Mac build**, so it is built from its release tag with CMake's
+  own archive. The script used is in `cmem/local/environment.md`.
 - **Sign-ins:** GitHub (git over HTTPS) and the assistant — neither travels with the drive.
 - **Linux guests:** glibc at or above the 2.28 baseline, and one Alpine guest for the musl builds
   ([platforms.md](platforms.md)).
@@ -122,17 +137,19 @@ One entry per project that told the workspace, with the letter that holds the de
     npm `.tgz`, so no `unzip` and no root).
   - **Then fetch Fil-C's source package by hand** (measured 2026-11-28 on the UTM guest): `.filc`
     in `build.zig.zon` is LAZY and `check-stages.ts` reads Zig's cache without building, so on a
-    fresh machine it fails at once with `ENOENT … ~/.cache/zig/p/<hash>/filc/tests`. Run zilc's
-    Zig 0.15.2 `zig fetch <the .filc url>` and check that the hash it prints equals
-    `build.zig.zon`'s; leave that cache where it is.
+    fresh machine it fails at once with `ENOENT … ~/.cache/zig/p/<hash>/filc/tests`. Download the
+    `.filc` url with `curl -fL --retry 5` first (2.2 GB; `gzip -t` it), then run zilc's Zig 0.15.2
+    `zig fetch ./<that file>` and check that the hash it prints equals `build.zig.zon`'s; leave that
+    cache where it is. Not `zig fetch <url>` directly: on the UTM guest it streamed for 58 min and
+    failed `ReadFailed`, while curl took under 4 min.
   - Needs network access to GitHub and several GB of downloads.
   - Done when `bun tools/sarcasm/check-stages.ts` prints `OK: every stage equal to upstream's`.
   - zilc is pushing its local-only branches to GitHub (owner, 2026-11-27), so the guest fetches
     them from there. Its unfinished checkpoint reaches the guest only once it is committed to
     the work branch — uncommitted files are not pushed. (2026-11-28: GitHub has
     `wip/cp10-partial`.)
-  - Status 2026-11-28: guest up (Ubuntu 26.04.1 x86_64, glibc 2.43), setup tool exit 0, the
-    `zig fetch` running; the stage check not yet passed.
+  - Status 2026-11-28: **done** on the UTM guest (Ubuntu 26.04.1 x86_64, glibc 2.43). The stage
+    check passed on zilc `ee762ea`: every stage 0 differ, xframe 214,551 log lines, 6 min 52 s.
 
 ## What stays behind on the dev machine
 
