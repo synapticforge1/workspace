@@ -33,9 +33,11 @@ Updated: 2026-11-28, after the two Macs and zilc's x86_64 guest were set up
 - Platforms passed: not applicable
 
 ## Next
-1. Finish the test machines (machine-setup.md): the GitHub sign-in on the Intel Mac and clones
-   onto both Macs' disks; the common toolchain in the Ubuntu guest; the distro containers there;
-   the arm64 Mac's guests (Ubuntu ARM64, Windows 11 arm64).
+1. Finish the test machines (machine-setup.md): the distro containers on the Ubuntu guest; the
+   arm64 Mac's guests (Ubuntu ARM64, Windows 11 arm64); a letter telling every project about
+   `tools/test-clone.ts`. Done 2026-11-28: both Macs signed in to GitHub (git's own helpers;
+   `gh` removed, rule 9) and holding clones of all 20 repos; the guest's common toolchain;
+   `tools/test-clone.ts`, which keeps a project's test clone in step with the drive.
 2. Verify answers to H33, H34, H37–H43 as each project pushes; close per item.
 3. Re-verify the open rows of `drift-register.md` (most date from 2026-09-20).
 

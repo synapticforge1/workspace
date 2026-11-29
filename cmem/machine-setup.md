@@ -33,15 +33,47 @@ Machine names, paths and setting values are in `cmem/local/environment.md`, neve
 
 ## Work on a copy, not on the drive
 
-- For anything that builds (Rust, Zig, C, the JVM, .NET, package installs): `git clone` the
-  repository FROM THE DRIVE onto the test machine's own disk, work there, and push back to the
-  drive's copy or to GitHub. A clone carries the tracked files and every branch.
+- **The drive owns the sessions; a clone only builds and tests** (owner, 2026-11-28: "I will be
+  opening the projects from the usb"; Claude prepares what the checks need "as efficient as
+  possible" under the workspace's drive-space rules). Every session opens its project from the
+  drive and keeps its notes, memory and everything git ignores there: `cmem/` (with
+  `cmem/local/`), `CLAUDE.md`, `.claude/`. Nothing ignored is ever copied back from a clone, so
+  there is one copy and no sync conflict.
+- **The tool: `bun ../workspace/tools/test-clone.ts <machine> prepare|collect|status|remove`**,
+  run by the project's own session inside its folder on the drive (Tooling rule 9: only the
+  session's repo fetches). Machines and clone roots: the workspace's `cmem/local/test-machines.json`.
+  - `prepare` pushes the drive's branches and tags into the clone (`refs/remotes/drive/*`; the
+    drive side pushes, so a guest that cannot reach the arm64 Mac is served the same way), then
+    checks out the drive's branch at the drive's commit. Incremental: about 2 s when little
+    changed. It refuses on uncommitted changes on the drive (`--force` tests the last commit
+    without them), uncommitted changes in the clone, or clone commits the drive lacks.
+  - It then copies the ignored inputs the project lists in its `cmem/local/test-inputs.txt` (one
+    repo-relative path per line), drive → clone only. It refuses `cmem/`, `CLAUDE.md`, `.claude/`
+    and any tracked path. Copies arrive non-executable: exFAT reports every file as 755.
+  - Results come back as text the session writes into `cmem/`, and as commits: `collect` fetches
+    the clone's branches into the drive repo as `refs/remotes/<machine>/*`. Nothing is merged.
+  - `status` prints branch, head, uncommitted count and size against the machine's limit; `remove`
+    deletes the clone (it refuses while the clone holds commits the drive lacks).
+- **The clones are a bounded cache (Tooling rule 15):** one per project per machine, under each
+  machine's clone root, limit 4 GB each (`test-machines.json`), cleared with `remove`. Kept between
+  checks because an update is cheap, and a clone is rebuilt with `prepare` at any time.
 - A clone does NOT carry what git ignores: each project's `cmem/local/`, `cmem/review-issues.md`,
   local environment files, stashes, and vendored downloads. Copy those by hand when a check needs
   them, or read them from the drive.
-- Branches that exist only on the drive (many are unpushed) are fetched with
-  `git fetch <drive path> '+refs/heads/*:refs/remotes/drive/*'`.
+- Branches that exist only on the drive (many are unpushed) reach the clone with `prepare`.
 - Reading notes and running pure TypeScript checks straight from the drive is fine.
+- **Done 2026-11-28 on both Macs:** all 20 repos in `~/synapticforge1/`, the drive's layout
+  (`universalWasmLoader/` included), each at the drive's branch and head; `test-clone.ts`
+  takes them over as they are. The Ubuntu guest holds none yet: `prepare` creates one when a
+  project's `linux-x64` check needs it.
+- **GitHub sign-in is git's own, never `gh`** (Tooling rule 9). On a Mac the system git config
+  already sets `credential.helper osxkeychain`: store the token with `git credential-osxkeychain
+  store`. On a machine reached only over SSH the keychain is locked, so scope a file store to
+  GitHub: `credential.https://github.com.helper` = `""` then `store` (`~/.git-credentials`, mode
+  600). Feed the token on stdin, never in a file or a command argument. Check with
+  `GIT_TERMINAL_PROMPT=0 git ls-remote <a private repo>`. **2026-11-28 correction:** the session
+  first used `gh` (installed on the Intel Mac, `gh auth setup-git` on both) against rule 9; moved
+  to the above the same day and `gh` removed from both Macs. Both Macs hold one token.
 
 ## Networking the test machines
 
@@ -119,6 +151,13 @@ Set up 2026-11-27 (owner and workspace). Names, addresses and accounts are in `c
   `JAVA_HOME` in `~/.zshenv`); no admin password is needed. Measured gap for Intel Macs
   (2026-11-28): **wabt ships no Intel Mac build**, so it is built from its release tag with CMake's
   own archive. The script used is in `cmem/local/environment.md`.
+- **On a Linux guest** (done 2026-11-28 on the UTM x86_64 guest): the same versions, user-level
+  into `~/tools`, from each project's Linux archive, sha256-checked where one is published. The
+  environment is one file, `~/.toolsenv`, sourced on the FIRST line of `~/.bashrc` (Ubuntu's
+  `.bashrc` returns early for non-interactive shells, so a later line never reaches an `ssh host
+  cmd`) and of `~/.profile`. Needs `sudo apt install build-essential` (the owner runs it): Rust
+  links with the system `cc`, and Go's cgo and V need it. Checked: Rust native and
+  `wasm32-wasip1` under wasmtime, Go with cgo, V. wabt has a Linux prebuilt; no source build.
 - **Sign-ins:** GitHub (git over HTTPS) and the assistant — neither travels with the drive.
 - **Linux guests:** glibc at or above the 2.28 baseline, and one Alpine guest for the musl builds
   ([platforms.md](platforms.md)).
