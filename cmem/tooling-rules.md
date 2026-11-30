@@ -173,7 +173,7 @@ same tooling errors "pop up over and over" and cause unnecessary rework.
    project") — section "Owner commands" appended, uncommitted, to `cmem/working-rules.md`
    (binaryang, wazmrt, zilc, the ten loaders), `cmem/INDEX.md` (wasmtk, wasmrt, rsxtk, S3D,
    zailc — no working-rules file there) or `cmem/conventions.md` (LeptonPad); lisp-wat_interpreter
-   has no `cmem/`. Letter H34. The 2026-11-27 amendment came from a zailc session (letter C54:
+   has no `cmem/`. Letter H34 (closed). The 2026-11-27 amendment came from a zailc session (letter C54:
    "pushing should mean push to the branch on github. 'merge to main' should merge the branch to
    main and prune the branch afterwards"); the owner confirmed it for every project the same day.
    Each project updates its own "Owner commands" section (letter H44).

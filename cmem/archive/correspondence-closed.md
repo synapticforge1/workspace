@@ -74,3 +74,5 @@ Full rows: [workspace-correspondence-to-2026-11-19.md](workspace-correspondence-
 - **H32** · 2026-11-09 · workspace → every repo that tags releases · CI makes the GitHub Release page · closed 2026-11-20 by the workspace (creator)
 - **C5** · 2026-10-26 · wasmrt → workspace · wasmrt's notes to verify and fold in · closed 2026-11-20 by wasmrt (creator)
 - **C48** · 2026-11-20 · wasmtk → binaryang · simplify-locals sinks a dependent chain without a depth bound (OOM) · closed 2026-11-27 by wasmtk (creator)
+- **C29** · 2026-11-07 · loader-js (SPEC owner) → the nine other loaders · Re-align to SPEC 4.0.0 · closed 2026-11-30 by loader-js (creator)
+- **H34** · 2026-11-10 · workspace → every project · The owner's words: commit, push, release · closed 2026-11-30 by the workspace (creator), superseded by H44

@@ -12,8 +12,14 @@ Updated: 2026-11-30, after a sweep of all 20 repos
   present); **binaryang 4.2.0** (2026-11-25, page by the flow, no "Tested on" line).
 - **loader-js** answered H37–H39, H41–H44, H46 and C49, all on its `main` `f677728`, verified.
   wasmrt and binaryang answered H44 (binaryang's is on a work branch, not `main`).
-- 32 correspondence items are open. New: C55 (wasmrt → wazmrt: every review first rebuilds the
-  C ABI library; owner, 2026-11-30). wazmrt has not answered.
+- 32 correspondence items are open (closed 2026-11-30: H34 by the workspace, superseded by H44;
+  C29 by loader-js). New: C55 (wasmrt → wazmrt: every review first rebuilds the C ABI library;
+  owner, 2026-11-30), not answered. C56 and C57 (rsxtk → wasmrt, found porting rsxtk to
+  `wasmrt-core` 4.0.0): a guest cannot read the live stdin; `memory.grow` / `table.grow` check
+  the ceiling per object, not summed. The cited lines exist at wasmrt `v4.0.0`; not answered.
+- In progress in the projects: rsxtk's switch to wasmrt (branch `wasmrt-switch`, 1 commit, not
+  on GitHub); binaryang `fix/defects-gaps` (3 commits, on GitHub); loader-js's first review
+  under the standard (30 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - Rule 12 since 2026-11-27: "push" goes to the branch only; "merge to main" merges, pushes
   `main`, then deletes the work branch (H44).
@@ -40,7 +46,7 @@ Updated: 2026-11-30, after a sweep of all 20 repos
    test clones) as they come. Done 2026-11-28: both Macs signed in to GitHub (git's own helpers;
    `gh` removed, rule 9) and holding clones of all 20 repos; the guest's common toolchain;
    `tools/test-clone.ts`, which keeps a project's test clone in step with the drive.
-2. Verify answers to H33, H34, H37–H43 as each project pushes; close per item.
+2. Verify answers to H33, H37–H46 as each project pushes; close per item.
 3. Re-verify the open rows of `drift-register.md` (most date from 2026-09-20).
 
 ## Waiting on owner
