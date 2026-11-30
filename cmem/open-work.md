@@ -11,11 +11,17 @@ Measured 2026-11-30, every repo against GitHub (`ls-remote`). Earlier closed and
 - **Every project's `main` equals GitHub's** (all 20 repos). **Unpushed:** LeptonPad `dev`, 1 commit
   ahead of GitHub's `dev`; wasmtk `test/cross-runtime-wazmrt-wasmrt` is on GitHub only under a
   `wip/` prefix.
-- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (3 commits, and 9 files
+- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (4 commits, and 8 files
   uncommitted — work in progress; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1).
 - **Work branch only on the drive:** rsxtk `wasmrt-switch` (1 commit, 2026-11-30: rsxtk runs on
-  `wasmrt-core` 4.0.0). Two findings from it went to wasmrt as letters C56 and C57.
-- **loader-js:** 33 files uncommitted on `review-2026-11-30` (its first review under the standard).
+  `wasmrt-core` 4.0.0). Its two findings (C56, C57) are fixed in wasmrt 4.1.0; rsxtk verifies
+  and closes them.
+- **loader-js:** its first review under the final standard is complete — 6 commits on
+  `review-2026-11-30`, only on the drive; your "push" and "merge to main" move it.
+- **wasmrt 4.1.0 shipped before wazmrt answered C58:** wasmrt now sums the memory and table
+  ceilings at growth; wazmrt 5.0.1 checks one object. The runtimes differ until wazmrt has a
+  session. (Decided 2026-11-30: one byte budget for memories and tables, the GC heap in bytes, a
+  collector before it joins — letter H47 to both runtimes.)
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
   2026-11-10, now out of date — H44).
 - **Branches only on the drive, every one already merged into `main`:** loader-js 1, loader-jvm

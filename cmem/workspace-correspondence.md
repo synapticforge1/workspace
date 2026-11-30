@@ -53,3 +53,5 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C55** · 2026-11-30 · wasmrt → wazmrt · First check of every review: the C ABI library is rebuilt from HEAD and its gate run · [letters/C55.md](letters/C55.md)
 - **C56** · 2026-11-30 · rsxtk → wasmrt · A WASI guest cannot read the live stdin: WasiCtx's stdin is a pre-filled buffer · [letters/C56.md](letters/C56.md)
 - **C57** · 2026-11-30 · rsxtk → wasmrt · memory.grow / table.grow check the ceiling per object, not summed per instance · [letters/C57.md](letters/C57.md)
+- **C58** · 2026-11-30 · wasmrt → wazmrt · Growth ceilings summed per instance in wasmrt 4.1.0 (C57); wazmrt 5.0.1 checks one object · [letters/C58.md](letters/C58.md)
+- **H47** · 2026-11-30 · workspace → wasmrt, wazmrt · One byte budget for memories and tables; GC heap in bytes; a collector before it joins · [letters/H47.md](letters/H47.md)

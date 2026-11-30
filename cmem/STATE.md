@@ -8,22 +8,21 @@ Updated: 2026-11-30, after a sweep of all 20 repos
 
 ## Now
 - Checked 2026-11-30, all 20 repos: every `main` equals GitHub's. Detail in open-work.md.
-- New releases read: **wasmrt 4.0.0** (2026-11-30, page by the release flow, "Tested on" line
-  present); **binaryang 4.2.0** (2026-11-25, page by the flow, no "Tested on" line).
-- **loader-js** answered H37–H39, H41–H44, H46 and C49, all on its `main` `f677728`, verified.
-  wasmrt and binaryang answered H44 (binaryang's is on a work branch, not `main`).
-- 32 correspondence items are open (closed 2026-11-30: H34 by the workspace, superseded by H44;
-  C29 by loader-js). New: C55 (wasmrt → wazmrt: every review first rebuilds the C ABI library;
-  owner, 2026-11-30), not answered. C56 and C57 (rsxtk → wasmrt, found porting rsxtk to
-  `wasmrt-core` 4.0.0): a guest cannot read the live stdin; `memory.grow` / `table.grow` check
-  the ceiling per object, not summed. The cited lines exist at wasmrt `v4.0.0`; not answered.
-- In progress in the projects: rsxtk's switch to wasmrt (branch `wasmrt-switch`, 1 commit, not
-  on GitHub); binaryang `fix/defects-gaps` (3 commits, on GitHub); loader-js's first review
-  under the standard (33 files uncommitted).
+- New releases read: **wasmrt 4.1.0** (2026-11-30, the second that day after 4.0.0; page by the
+  release flow with a "Tested on" line; crates.io reads 4.1.0). **binaryang 4.2.0** (2026-11-25,
+  page by the flow, no "Tested on" line).
+- wasmrt 4.1.0 answers rsxtk's two letters: C56 (a guest can now read the live stdin) and C57
+  (growth ceilings summed per instance). The named tests exist at the tag; rsxtk closes them.
+- **The two runtimes now differ on a resource ceiling:** C58 asked wazmrt for the same rule
+  before 4.1.0 shipped; wazmrt 5.0.1 still checks one object and has not answered. C55 (every
+  review first rebuilds the C ABI library) is unanswered by wazmrt too.
+- **loader-js finished its first review under the final standard** (6 commits on its branch
+  `review-2026-11-30`, not pushed). It answered H37–H39, H41–H44, H46 and C49 on `main`.
+- 34 correspondence items are open (closed 2026-11-30: H34, superseded by H44; C29 by loader-js).
+  New: H47 to both runtimes (owner: one byte budget for memories and tables; GC heap in bytes).
+- In progress: rsxtk's switch to wasmrt (branch `wasmrt-switch`, 1 commit, not on GitHub);
+  binaryang `fix/defects-gaps` (4 commits, on GitHub; 8 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
-- Rule 12 since 2026-11-27: "push" goes to the branch only; "merge to main" merges, pushes
-  `main`, then deletes the work branch (H44).
-
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its
   desktop). Both Macs carry the same toolchain versions.
