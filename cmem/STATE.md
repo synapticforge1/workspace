@@ -19,7 +19,7 @@ Updated: 2026-11-30, after a sweep of all 20 repos
   the ceiling per object, not summed. The cited lines exist at wasmrt `v4.0.0`; not answered.
 - In progress in the projects: rsxtk's switch to wasmrt (branch `wasmrt-switch`, 1 commit, not
   on GitHub); binaryang `fix/defects-gaps` (3 commits, on GitHub); loader-js's first review
-  under the standard (30 files uncommitted).
+  under the standard (33 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - Rule 12 since 2026-11-27: "push" goes to the branch only; "merge to main" merges, pushes
   `main`, then deletes the work branch (H44).

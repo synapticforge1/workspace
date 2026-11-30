@@ -11,11 +11,11 @@ Measured 2026-11-30, every repo against GitHub (`ls-remote`). Earlier closed and
 - **Every project's `main` equals GitHub's** (all 20 repos). **Unpushed:** LeptonPad `dev`, 1 commit
   ahead of GitHub's `dev`; wasmtk `test/cross-runtime-wazmrt-wasmrt` is on GitHub only under a
   `wip/` prefix.
-- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (3 commits, and 7 files
+- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (3 commits, and 9 files
   uncommitted — work in progress; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1).
 - **Work branch only on the drive:** rsxtk `wasmrt-switch` (1 commit, 2026-11-30: rsxtk runs on
   `wasmrt-core` 4.0.0). Two findings from it went to wasmrt as letters C56 and C57.
-- **loader-js:** 30 files uncommitted on `review-2026-11-30` (its first review under the standard).
+- **loader-js:** 33 files uncommitted on `review-2026-11-30` (its first review under the standard).
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
   2026-11-10, now out of date — H44).
 - **Branches only on the drive, every one already merged into `main`:** loader-js 1, loader-jvm
