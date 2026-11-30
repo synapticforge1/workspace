@@ -5,24 +5,34 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-11-27, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-11-30, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
 - **Every project's `main` equals GitHub's** (all 20 repos). **Unpushed:** LeptonPad `dev`, 1 commit
-  ahead of GitHub's `dev`. wasmtk's two work branches are on GitHub under a `wip/` prefix.
+  ahead of GitHub's `dev`; wasmtk `test/cross-runtime-wazmrt-wasmrt` is on GitHub only under a
+  `wip/` prefix.
+- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (2 commits, and 7 files
+  uncommitted — work in progress; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1).
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
-  2026-11-10). Nothing else.
-- **Branches only on the drive, every one already merged into `main`:** loader-js 16, loader-jvm
-  20, loader-v 16, S3D 1 (`trial/native-render`, with one stash of 2026-11-11), rsxtk 1.
-- **binaryang, to confirm in its session:** its local branches went from 58 to 1. Four commits
-  are now held only by the reflog and match nothing on `main` by content or by title (`fb01312bf`,
-  `504047ee1`, `371ed605d`, `0c9372318`). They stay recoverable while the reflog keeps them.
+  2026-11-10, now out of date — H44).
+- **Branches only on the drive, every one already merged into `main`:** loader-js 17, loader-jvm
+  20, loader-v 16, S3D 1 (`trial/native-render`, with one stash of 2026-11-11), rsxtk 1, wasmtk 1.
+- **binaryang, to confirm in its session:** its local branches went from 58 to 1 on 2026-11-27.
+  Four commits are held only by the reflog and match nothing on `main` by content or by title
+  (`fb01312bf`, `504047ee1`, `371ed605d`, `0c9372318`). Still present 2026-11-30.
+- **binaryang 4.2.0's release page has no "Tested on" line** (read 2026-11-30; the page was made
+  by the release flow on 2026-11-25). wasmrt 4.0.0's page has one.
+- (Decided 2026-11-30: loader-js's host module stays `host.js` with a type file, not `host.ts` —
+  it is a JavaScript project and the file is handed to the host system as it is. H39.)
+- **`synapticforge1.sln` in the workspace folder:** made by the editor's C# extension on
+  2026-11-27, used by nothing; it lists only loader-dotnet's two projects. Safe to delete.
 - (Decided 2026-11-27: "push" goes to the branch only, "merge to main" merges, pushes `main`, then
   deletes the work branch; every project; record branches stay. Rule 12, letters C54 and H44.)
-- **Seven loaders have had no session since 2026-11-12** (-dart, -dotnet, -go, -py, -rs, -v, and
-  -jvm and -c since 11-24). Waiting there: the review standard (H37), the memory guide (H38), the
-  testing tiers (H40), the letter format and location (H41, H42), the scratch rule (H43), and
-  wasmtk's new fixtures stamp (C49 — loader-js first, then the nine ports).
+- **Six loaders have had no session since 2026-11-12** (-dart, -dotnet, -go, -py, -rs, -v; -jvm
+  and -c none since 11-24). Waiting there: the review standard (H37), the memory guide (H38), the
+  testing tiers (H40), the letter format and location (H41, H42), the scratch rule (H43), the
+  four owner words (H44), test clones (H46), and wasmtk's fixtures stamp (C49 — loader-js has
+  re-stamped, `f677728`; the nine ports copy it next).
 - **Test machines** (H37): an x86_64 Mac with UTM guests (Parallels would not install, owner 2026-11-28; `win-x64` stays on the Windows laptop) and an arm64 Mac with Parallels 26.5.
   Until then a release states what it was tested on and lists the rest as `pending`.
 - **The Linux distro list** for `linux-x64`: at least one glibc 2.28 distro (a RHEL 8 rebuild)

@@ -33,7 +33,7 @@ its own toolchain's target name beside the ID (e.g. `aarch64-unknown-linux-gnu` 
 
 | role | covers natively |
 | --- | --- |
-| dev machine (the Windows laptop) | `win-x64` — **the only `win-x64` machine** (owner, 2026-11-28: Parallels and Windows would not install on the Intel Mac); `linux-x64` through WSL — **Ubuntu only** (owner, 2026-11-17) |
+| dev machine (the Windows laptop) | `win-x64` — **the only `win-x64` machine** (owner, 2026-11-28: none on the Intel Mac); `linux-x64` through WSL — **Ubuntu only** (owner, 2026-11-17) |
 | Intel Mac + UTM guests | `mac-x64`, `linux-x64` — **a series of Linux distros** (owner, 2026-11-17); guests run under **UTM, not Parallels** (owner, 2026-11-28), virtualized, not emulated |
 | arm64 Mac + Parallels 26 guests | `mac-arm64`, `win-arm64`, `linux-arm64` (Parallels measured 26.5.0 on 2026-11-27; this row said 27) |
 
@@ -168,7 +168,8 @@ each loader's manifest on 2026-11-19.
 
 - **The host module is named in each language's own way**, one per project: `host.ts`,
   `host.dart`, `Host.kt`, `host.go` — same role, same gate (no other file calls the language's
-  file, path, network or process APIs), same on-demand self-check.
+  file, path, network or process APIs), same on-demand self-check. loader-js is JavaScript and
+  names it `host.js` with a type file `host.d.ts` (owner, 2026-11-30, letter H39).
 - **loader-go, one caveat:** wazero generates machine code differently for x64 and arm64, so ONE
   run per processor type is worth having when an arm64 machine is at hand — not one per OS.
 - **Tier 2's smoke check** answers the one thing that can differ per platform there: is the

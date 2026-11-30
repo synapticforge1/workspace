@@ -1,20 +1,22 @@
 # STATE: synapticforge1 workspace
 
-Updated: 2026-11-29, after the test machines and test-clone.ts; letter H46
+Updated: 2026-11-30, after a sweep of all 20 repos
 
 ## Version
 - The repository `synapticforge1/workspace` (public); nothing is released from it.
 - Working branch: main
 
 ## Now
-- Checked 2026-11-27, all 20 repos: every `main` equals GitHub's. One unpushed commit (LeptonPad
-  `dev`), one uncommitted file (loader-dotnet). Detail in open-work.md.
-- The seven projects that held machine-only data each wrote into their `cmem/local/` today:
-  binaryang, wasmrt, wazmrt, zailc, zilc, loader-zig, loader-js. Contents not audited here.
-- Bun 1.4.5 is now the installed version (Tooling rule 10: notations follow it).
-- 29 correspondence items are open. New: C53 (zilc's test-machine needs), C54 (zailc) and H44
-  (to every project): "push" now goes to the branch only; "merge to main" merges, pushes `main`,
-  then deletes the work branch (rule 12, decided by the owner 2026-11-27).
+- Checked 2026-11-30, all 20 repos: every `main` equals GitHub's. Detail in open-work.md.
+- New releases read: **wasmrt 4.0.0** (2026-11-30, page by the release flow, "Tested on" line
+  present); **binaryang 4.2.0** (2026-11-25, page by the flow, no "Tested on" line).
+- **loader-js** answered H37–H39, H41–H44, H46 and C49, all on its `main` `f677728`, verified.
+  wasmrt and binaryang answered H44 (binaryang's is on a work branch, not `main`).
+- 32 correspondence items are open. New: C55 (wasmrt → wazmrt: every review first rebuilds the
+  C ABI library; owner, 2026-11-30). wazmrt has not answered.
+- Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
+- Rule 12 since 2026-11-27: "push" goes to the branch only; "merge to main" merges, pushes
+  `main`, then deletes the work branch (H44).
 
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its

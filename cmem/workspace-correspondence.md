@@ -52,3 +52,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C54** · 2026-11-27 · zailc → workspace · The owner's "push" and "merge to main", and branch pruning, for rule 12 · [letters/C54.md](letters/C54.md)
 - **H45** · 2026-11-28 · workspace → loader-jvm · The JDK standard is Temurin 25 with `--release 17`; loader-jvm builds for 24 · [letters/H45.md](letters/H45.md)
 - **H46** · 2026-11-29 · workspace → every project · Platform checks run in a test clone; `tools/test-clone.ts` keeps it in step with the drive · [letters/H46.md](letters/H46.md)
+- **C55** · 2026-11-30 · wasmrt → wazmrt · First check of every review: the C ABI library is rebuilt from HEAD and its gate run · [letters/C55.md](letters/C55.md)
