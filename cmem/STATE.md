@@ -7,12 +7,12 @@ Updated: 2026-12-02, after a sweep of all 20 repos
 - Working branch: main
 
 ## Now
-- Checked 2026-12-02: 19 of 20 `main` = GitHub's; **wasmrt's is 6 commits ahead, drive only** (open-work.md).
-- **The runtimes agreed H47 steps 1 and 2** and both built them, unreleased: one byte budget
-  for memories and tables (8 bytes per table entry), `--max-gc-bytes`. Step 3 (owner, 2026-12-02): no
-  collector in the runtimes; a language brings its own (wasmrt recorded it; wazmrt not yet).
+- Checked 2026-12-02 (evening): 19 of 20 `main` = GitHub's; wasmrt's is 2 commits ahead, drive only (open-work.md).
+- **wasmrt 5.0.0 is released** (2026-12-02; tag, three crates and the page read back): H47 and C62 shipped.
+- H47: one byte budget for memories and tables, `--max-gc-bytes`; wazmrt built it, unreleased. Step 3 (owner):
+  no collector in the runtimes; a language brings its own (wazmrt's STATE still lists a collector "to schedule").
 - The runtimes also agreed two new refusals (C62, contract v46): over 100 memories, and a
-  subtype chain deeper than 63. Both built, unreleased. wasmrt is reviewing a 5.0.0.
+  subtype chain deeper than 63. wazmrt's side is unreleased (contract v47 now).
 - wazmrt had its first review under the final standard (merged 2026-12-01) and answered H44
   and H46. wasmrt closed C50, C51, C52, C55, C58 and C61.
 - **loader-js's first review is merged** (`main` `3e46265`). New from it: C59 (one licensor,
@@ -22,7 +22,7 @@ Updated: 2026-12-02, after a sweep of all 20 repos
 - Owner, 2026-12-02: wasic and zail keep TypeScript's rules; no-heap techniques only where a
   value provably stays in scope, a heap for the rest (H48; zailc's DD-42 already says so).
 - 33 correspondence items are open. In progress: binaryang `fix/defects-gaps` (6 commits, on GitHub); rsxtk `wasmrt-switch`
-  (1 commit, only on the drive); wazmrt (24 files uncommitted).
+  (1 commit, only on the drive).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its

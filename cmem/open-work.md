@@ -8,24 +8,28 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 Measured 2026-12-02, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
-- **19 of 20 `main` branches equal GitHub's. wasmrt's is 6 commits ahead, on the drive only**
-  (`e08f269` on GitHub, `0bc199b` here; branch `review-w13` at the same commit): W13 / R1 / W9,
-  the H47 step 3 wording, memory. Nothing uncommitted there. A "push" in wasmrt's session.
-- **wazmrt: 24 files uncommitted on `main`** (source, the surface file, review mutants, a new
-  `src/stdio.zig`): work in progress in its session.
+- **wasmrt 5.0.0 is released** (2026-12-02). Read back: tag `v5.0.0` on `85b94a8` on GitHub;
+  `wasmrt`, `wasmrt-core`, `wasmrt-capi` at 5.0.0 on crates.io; the release page is published
+  and carries "Tested on" lines for `win-x64` and `linux-x64` (WSL). It ships H47 and C62.
+- **19 of 20 `main` branches equal GitHub's. wasmrt's is 2 commits ahead, on the drive only**
+  (`e818ca0` on GitHub, `85bc877` here): review-note fixes made after 5.0.0, so they are in no
+  release. A "push" in wasmrt's session.
+- wazmrt committed and pushed its work (`main` `1b3436a`: review rounds 7 and 8, contract v47);
+  nothing uncommitted. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
+  the owner's decision of 2026-12-02 replaced; it has not answered that decision in H47.
 - Only on the drive: rsxtk `wasmrt-switch` (1 commit: rsxtk runs on `wasmrt-core`); wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
 - **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
   uncommitted; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`
   (2 memory commits after 2.16.4).
 - **H47, the shared budget:** both runtimes agreed and built steps 1 and 2 (8 bytes per table
-  entry, `--max-gc-bytes`); neither has released them. (Decided 2026-12-02, step 3: no
+  entry, `--max-gc-bytes`). (Decided 2026-12-02, step 3: no
   collector in the runtimes — a language brings its own; revisit only for a concrete reason.)
-  wasmrt recorded step 3 (`0bc199b`, not on GitHub yet); wazmrt has not answered it.
+  wasmrt released all of it in 5.0.0; wazmrt has built steps 1 and 2 and not released them.
 - (Decided 2026-12-02, C59: the licensor is spelled "Jon Marcum". wasmtk changes its three
   notices in its next session; binaryang's two quoting texts follow.)
 - **Unreleased in the runtimes:** the H47 budget and the two new refusals of C62 (over 100
-  memories; subtype depth over 63). wasmrt is reviewing a 5.0.0; wazmrt's next release carries
+  memories; subtype depth over 63). wasmrt 5.0.0 carries them; wazmrt's next release carries
   its side. Until both ship, the released runtimes differ on these.
 - **rsxtk closes C56 and C57** once it verifies on wasmrt 4.1.0 (no rsxtk session since).
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
