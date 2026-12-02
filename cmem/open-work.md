@@ -11,9 +11,10 @@ Measured 2026-12-02, every repo against GitHub (`ls-remote`). Earlier closed and
 - **wasmrt 5.0.0 is released** (2026-12-02). Read back: tag `v5.0.0` on `85b94a8` on GitHub;
   `wasmrt`, `wasmrt-core`, `wasmrt-capi` at 5.0.0 on crates.io; the release page is published
   and carries "Tested on" lines for `win-x64` and `linux-x64` (WSL). It ships H47 and C62.
-- **19 of 20 `main` branches equal GitHub's. wasmrt's is 2 commits ahead, on the drive only**
-  (`e818ca0` on GitHub, `85bc877` here): review-note fixes made after 5.0.0, so they are in no
-  release. A "push" in wasmrt's session.
+- **wasmrt is part-way through releasing 5.0.1** (seen late 2026-12-02): the review-note fixes
+  made after 5.0.0, the licence copies and the 5.0.1 notes are on GitHub (`cf1a5a8`); the
+  version-bump commit `3b95e7b` is on the drive only, and there is no `v5.0.1` tag yet. The
+  other 19 `main` branches equal GitHub's.
 - wazmrt committed and pushed its work (`main` `1b3436a`: review rounds 7 and 8, contract v47);
   nothing uncommitted. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
   the owner's decision of 2026-12-02 replaced; it has not answered that decision in H47.

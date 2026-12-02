@@ -7,7 +7,7 @@ Updated: 2026-12-02, after a sweep of all 20 repos
 - Working branch: main
 
 ## Now
-- Checked 2026-12-02 (evening): 19 of 20 `main` = GitHub's; wasmrt's is 2 commits ahead, drive only (open-work.md).
+- Checked late 2026-12-02: 19 of 20 `main` = GitHub's; wasmrt is mid-release of 5.0.1 (bump commit drive only, no tag).
 - **wasmrt 5.0.0 is released** (2026-12-02; tag, three crates and the page read back): H47 and C62 shipped.
 - H47: one byte budget for memories and tables, `--max-gc-bytes`; wazmrt built it, unreleased. Step 3 (owner):
   no collector in the runtimes; a language brings its own (wazmrt's STATE still lists a collector "to schedule").
