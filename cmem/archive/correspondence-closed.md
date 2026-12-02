@@ -76,3 +76,9 @@ Full rows: [workspace-correspondence-to-2026-11-19.md](workspace-correspondence-
 - **C48** · 2026-11-20 · wasmtk → binaryang · simplify-locals sinks a dependent chain without a depth bound (OOM) · closed 2026-11-27 by wasmtk (creator)
 - **C29** · 2026-11-07 · loader-js (SPEC owner) → the nine other loaders · Re-align to SPEC 4.0.0 · closed 2026-11-30 by loader-js (creator)
 - **H34** · 2026-11-10 · workspace → every project · The owner's words: commit, push, release · closed 2026-11-30 by the workspace (creator), superseded by H44
+- **C51** · 2026-11-25 · wasmrt → wazmrt · `interop.md` split into 12 files, every section verbatim; wazmrt mirrors · closed 2026-12-01 by wasmrt (creator)
+- **C55** · 2026-11-30 · wasmrt → wazmrt · First check of every review: the C ABI library is rebuilt from HEAD and its gate run · closed 2026-12-01 by wasmrt (creator)
+- **C58** · 2026-11-30 · wasmrt → wazmrt · Growth ceilings summed per instance in wasmrt 4.1.0 (C57); wazmrt 5.0.1 checks one object · closed 2026-12-01 by wasmrt (creator)
+- **C50** · 2026-11-24 · wasmrt → wazmrt · 3.0.0: three `--features` verdicts, implementation limits, refusal wording (contract v44–v45) · closed 2026-12-01 by wasmrt (creator)
+- **C61** · 2026-12-01 · wasmrt → wazmrt · H47 steps 1–2: the 256 MiB GC default agreed and the rows for contract v43 · closed 2026-12-01 by wasmrt (creator)
+- **C52** · 2026-11-25 · wasmrt → binaryang · four D1 names wasmrt spells differently (`select` 0x1c, three `… null` casts): which does D1 intend? · closed 2026-12-02 by wasmrt (creator)

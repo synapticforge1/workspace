@@ -5,30 +5,36 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-11-30, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-02, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
-- **Every project's `main` equals GitHub's** (all 20 repos). **Unpushed:** LeptonPad `dev`, 1 commit
-  ahead of GitHub's `dev`; wasmtk `test/cross-runtime-wazmrt-wasmrt` is on GitHub only under a
-  `wip/` prefix.
-- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (4 commits, and 8 files
-  uncommitted — work in progress; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1).
-- **Work branch only on the drive:** rsxtk `wasmrt-switch` (1 commit, 2026-11-30: rsxtk runs on
-  `wasmrt-core` 4.0.0). Its two findings (C56, C57) are fixed in wasmrt 4.1.0; rsxtk verifies
-  and closes them.
-- **loader-js:** its first review under the final standard is complete — 6 commits on
-  `review-2026-11-30`, only on the drive; your "push" and "merge to main" move it.
-- **wasmrt 4.1.0 shipped before wazmrt answered C58:** wasmrt now sums the memory and table
-  ceilings at growth; wazmrt 5.0.1 checks one object. The runtimes differ until wazmrt has a
-  session. (Decided 2026-11-30: one byte budget for memories and tables, the GC heap in bytes, a
-  collector before it joins — letter H47 to both runtimes.)
+- **19 of 20 `main` branches equal GitHub's. wasmrt's is 6 commits ahead, on the drive only**
+  (`e08f269` on GitHub, `0bc199b` here; branch `review-w13` at the same commit): W13 / R1 / W9,
+  the H47 step 3 wording, memory. Nothing uncommitted there. A "push" in wasmrt's session.
+- **wazmrt: 24 files uncommitted on `main`** (source, the surface file, review mutants, a new
+  `src/stdio.zig`): work in progress in its session.
+- Only on the drive: rsxtk `wasmrt-switch` (1 commit: rsxtk runs on `wasmrt-core`); wasmtk
+  `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
+- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
+  uncommitted; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`
+  (2 memory commits after 2.16.4).
+- **H47, the shared budget:** both runtimes agreed and built steps 1 and 2 (8 bytes per table
+  entry, `--max-gc-bytes`); neither has released them. (Decided 2026-12-02, step 3: no
+  collector in the runtimes — a language brings its own; revisit only for a concrete reason.)
+  wasmrt recorded step 3 (`0bc199b`, not on GitHub yet); wazmrt has not answered it.
+- (Decided 2026-12-02, C59: the licensor is spelled "Jon Marcum". wasmtk changes its three
+  notices in its next session; binaryang's two quoting texts follow.)
+- **Unreleased in the runtimes:** the H47 budget and the two new refusals of C62 (over 100
+  memories; subtype depth over 63). wasmrt is reviewing a 5.0.0; wazmrt's next release carries
+  its side. Until both ship, the released runtimes differ on these.
+- **rsxtk closes C56 and C57** once it verifies on wasmrt 4.1.0 (no rsxtk session since).
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
   2026-11-10, now out of date — H44).
-- **Branches only on the drive, every one already merged into `main`:** loader-js 1, loader-jvm
+- **Branches only on the drive, every one already merged into `main`:** loader-jvm
   20, loader-v 16, S3D 1 (`trial/native-render`, with one stash of 2026-11-11), rsxtk 1, wasmtk 1.
 - **binaryang, to confirm in its session:** its local branches went from 58 to 1 on 2026-11-27.
   Four commits are held only by the reflog and match nothing on `main` by content or by title
-  (`fb01312bf`, `504047ee1`, `371ed605d`, `0c9372318`). Still present 2026-11-30.
+  (`fb01312bf`, `504047ee1`, `371ed605d`, `0c9372318`). Still present 2026-12-02.
 - **binaryang 4.2.0's release page has no "Tested on" line** (read 2026-11-30; the page was made
   by the release flow on 2026-11-25). wasmrt 4.0.0's page has one.
 - (Decided 2026-11-30: loader-js's host module stays `host.js` with a type file, not `host.ts` —
@@ -53,6 +59,8 @@ Measured 2026-11-30, every repo against GitHub (`ls-remote`). Earlier closed and
 - **H19:** only the GitHub Support requests for old commits served by hash — wasmtk (now three
   rewrites), wazmrt, loader-dotnet and zilc have theirs drafted; zailc's is open; binaryang's can
   name both purges.
+- (Decided 2026-12-02: the memory model for wasic and zail is Goose's ideas where TypeScript's
+  rules allow and a heap for the rest — letter H48. Its answers feed the question below.)
 - **zail and wasic: one definition of TypeScript-syntax semantics, or two?** (divergence I17,
   2026-11-07) zail's grammar is now TypeScript's syntax; wasmtk's `wasic` compiles TypeScript too.
   Both chose `number` = f64; integers, indexes, division and strings are chosen separately. Shared

@@ -43,7 +43,9 @@ Compiled 2026-09-20. Where the siblings disagree, the disagreement is named and 
   `MIT OR Apache-2.0`. Loader ports are MIT-only; -go and -dotnet were corrected away from the
   compound expression because no Apache text existed. -c's vcpkg port declares
   `MIT AND Apache-2.0 WITH LLVM-exception` because it bundles the wasmtime binary.
-- **Copyright line varies** (`2026 Jon Marcum` vs `2024 J.R. Marcum`); pick one.
+- **Copyright line:** one licensor, spelled "Jon Marcum" (owner, 2026-12-02: "We want to Keep "Jon Marcum""; 2026-11-30: the two spellings are one
+  person, "we should correct the locations where this differs"). wasmtk's three notices change (letter C59);
+  the year stays the year of first publication.
 - **Third-party code**: "looking at" is free; copying or porting needs the Adoption Checklist and a
   Component Ledger entry first (`third_party/LICENSES.md`). A compliant repository is not a
   compliant distribution — check what the build installs.

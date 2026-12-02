@@ -1,27 +1,28 @@
 # STATE: synapticforge1 workspace
 
-Updated: 2026-11-30, after a sweep of all 20 repos
+Updated: 2026-12-02, after a sweep of all 20 repos
 
 ## Version
 - The repository `synapticforge1/workspace` (public); nothing is released from it.
 - Working branch: main
 
 ## Now
-- Checked 2026-11-30, all 20 repos: every `main` equals GitHub's. Detail in open-work.md.
-- New releases read: **wasmrt 4.1.0** (2026-11-30, the second that day after 4.0.0; page by the
-  release flow with a "Tested on" line; crates.io reads 4.1.0). **binaryang 4.2.0** (2026-11-25,
-  page by the flow, no "Tested on" line).
-- wasmrt 4.1.0 answers rsxtk's two letters: C56 (a guest can now read the live stdin) and C57
-  (growth ceilings summed per instance). The named tests exist at the tag; rsxtk closes them.
-- **The two runtimes now differ on a resource ceiling:** C58 asked wazmrt for the same rule
-  before 4.1.0 shipped; wazmrt 5.0.1 still checks one object and has not answered. C55 (every
-  review first rebuilds the C ABI library) is unanswered by wazmrt too.
-- **loader-js finished its first review under the final standard** (6 commits on its branch
-  `review-2026-11-30`, not pushed). It answered H37–H39, H41–H44, H46 and C49 on `main`.
-- 34 correspondence items are open (closed 2026-11-30: H34, superseded by H44; C29 by loader-js).
-  New: H47 to both runtimes (owner: one byte budget for memories and tables; GC heap in bytes).
-- In progress: rsxtk's switch to wasmrt (branch `wasmrt-switch`, 1 commit, not on GitHub);
-  binaryang `fix/defects-gaps` (4 commits, on GitHub; 8 files uncommitted).
+- Checked 2026-12-02: 19 of 20 `main` = GitHub's; **wasmrt's is 6 commits ahead, drive only** (open-work.md).
+- **The runtimes agreed H47 steps 1 and 2** and both built them, unreleased: one byte budget
+  for memories and tables (8 bytes per table entry), `--max-gc-bytes`. Step 3 (owner, 2026-12-02): no
+  collector in the runtimes; a language brings its own (wasmrt recorded it; wazmrt not yet).
+- The runtimes also agreed two new refusals (C62, contract v46): over 100 memories, and a
+  subtype chain deeper than 63. Both built, unreleased. wasmrt is reviewing a 5.0.0.
+- wazmrt had its first review under the final standard (merged 2026-12-01) and answered H44
+  and H46. wasmrt closed C50, C51, C52, C55, C58 and C61.
+- **loader-js's first review is merged** (`main` `3e46265`). New from it: C59 (one licensor,
+  "Jon Marcum", confirmed by the owner; wasmtk's notices change) and C60 (SPEC 4.1.0: a size limit on fetched bodies).
+- **LeptonPad released 2.16.0 to 2.16.4** (tags on GitHub; the repo is private, so its pages
+  were not read). It answered H44 and H46; `host.ts` is on its `main`.
+- Owner, 2026-12-02: wasic and zail keep TypeScript's rules; no-heap techniques only where a
+  value provably stays in scope, a heap for the rest (H48; zailc's DD-42 already says so).
+- 33 correspondence items are open. In progress: binaryang `fix/defects-gaps` (6 commits, on GitHub); rsxtk `wasmrt-switch`
+  (1 commit, only on the drive); wazmrt (24 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its
