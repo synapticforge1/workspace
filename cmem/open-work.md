@@ -5,19 +5,25 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-02, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
 - **wasmrt 5.0.0 is released** (2026-12-02). Read back: tag `v5.0.0` on `85b94a8` on GitHub;
   `wasmrt`, `wasmrt-core`, `wasmrt-capi` at 5.0.0 on crates.io; the release page is published
   and carries "Tested on" lines for `win-x64` and `linux-x64` (WSL). It ships H47 and C62.
-- **wasmrt is part-way through releasing 5.0.1** (seen late 2026-12-02): the review-note fixes
-  made after 5.0.0, the licence copies and the 5.0.1 notes are on GitHub (`cf1a5a8`); the
-  version-bump commit `3b95e7b` is on the drive only, and there is no `v5.0.1` tag yet. The
-  other 19 `main` branches equal GitHub's.
-- wazmrt committed and pushed its work (`main` `1b3436a`: review rounds 7 and 8, contract v47);
-  nothing uncommitted. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
+- **wasmrt 5.0.1 is released** (2026-12-02; read back 2026-12-04): tag `v5.0.1` on `3b95e7b`,
+  the three crates at 5.0.1 on crates.io, the page published with the same two "Tested on"
+  lines. It holds the review-note fixes made after 5.0.0 and a licence-copy correction. Since:
+  two commits on `main` (`9ad5186`), unreleased — no machine path in the built binaries, and a
+  dispatch design waiting for the owner in wasmrt's session.
+- **All 20 `main` branches equal GitHub's** (2026-12-04).
+- wazmrt's `main` is `18bfd95` (2026-12-04: an assembler round-trip check, memory); one memory
+  file uncommitted. Still unreleased: its side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
   the owner's decision of 2026-12-02 replaced; it has not answered that decision in H47.
+- **H10, wazmrt (2026-12-04):** its generated copy of binaryang's definitions has the same
+  content but an old version label (3.0.4, binaryang is 4.2.0), so its diff check fails. The
+  check is not in its CI. wazmrt's next step: regenerate in a commit of its own.
+- H6: wasmrt answered done (2026-12-04). Left on H6: wasmtk's H6.5b.
 - Only on the drive: rsxtk `wasmrt-switch` (1 commit: rsxtk runs on `wasmrt-core`); wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
 - **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
