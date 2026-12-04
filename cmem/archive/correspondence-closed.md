@@ -82,3 +82,6 @@ Full rows: [workspace-correspondence-to-2026-11-19.md](workspace-correspondence-
 - **C50** · 2026-11-24 · wasmrt → wazmrt · 3.0.0: three `--features` verdicts, implementation limits, refusal wording (contract v44–v45) · closed 2026-12-01 by wasmrt (creator)
 - **C61** · 2026-12-01 · wasmrt → wazmrt · H47 steps 1–2: the 256 MiB GC default agreed and the rows for contract v43 · closed 2026-12-01 by wasmrt (creator)
 - **C52** · 2026-11-25 · wasmrt → binaryang · four D1 names wasmrt spells differently (`select` 0x1c, three `… null` casts): which does D1 intend? · closed 2026-12-02 by wasmrt (creator)
+- **C63** · 2026-12-04 · wasmrt → wazmrt · What does wazmrt charge for a GC object's descriptor slot (custom descriptors)? · closed 2026-12-04 by wasmrt (creator)
+- **C56** · 2026-11-30 · rsxtk → wasmrt · A WASI guest cannot read the live stdin: WasiCtx's stdin is a pre-filled buffer · closed 2026-12-04 by rsxtk (creator)
+- **C57** · 2026-11-30 · rsxtk → wasmrt · memory.grow / table.grow check the ceiling per object, not summed per instance · closed 2026-12-04 by rsxtk (creator)

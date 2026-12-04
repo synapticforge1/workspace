@@ -14,8 +14,9 @@ Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and
 - **wasmrt 5.0.1 is released** (2026-12-02; read back 2026-12-04): tag `v5.0.1` on `3b95e7b`,
   the three crates at 5.0.1 on crates.io, the page published with the same two "Tested on"
   lines. It holds the review-note fixes made after 5.0.0 and a licence-copy correction. Since:
-  two commits on `main` (`9ad5186`), unreleased — no machine path in the built binaries, and a
-  dispatch design waiting for the owner in wasmrt's session.
+  three commits on `main` (`4a1d721`), unreleased — no machine path in the built binaries, a
+  dispatch design waiting for the owner in wasmrt's session, and its copy of binaryang's
+  definitions re-labelled to 4.2.0 (H10; data unchanged). Two memory files uncommitted.
 - **All 20 `main` branches equal GitHub's** (2026-12-04).
 - wazmrt's `main` is `18bfd95` (2026-12-04: an assembler round-trip check, memory); one memory
   file uncommitted. Still unreleased: its side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
