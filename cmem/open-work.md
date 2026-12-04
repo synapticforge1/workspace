@@ -8,24 +8,26 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
-- **wasmrt 5.0.0 is released** (2026-12-02). Read back: tag `v5.0.0` on `85b94a8` on GitHub;
-  `wasmrt`, `wasmrt-core`, `wasmrt-capi` at 5.0.0 on crates.io; the release page is published
-  and carries "Tested on" lines for `win-x64` and `linux-x64` (WSL). It ships H47 and C62.
-- **wasmrt 5.0.1 is released** (2026-12-02; read back 2026-12-04): tag `v5.0.1` on `3b95e7b`,
-  the three crates at 5.0.1 on crates.io, the page published with the same two "Tested on"
-  lines. It holds the review-note fixes made after 5.0.0 and a licence-copy correction. Since:
-  three commits on `main` (`4a1d721`), unreleased — no machine path in the built binaries, a
-  dispatch design waiting for the owner in wasmrt's session, and its copy of binaryang's
-  definitions re-labelled to 4.2.0 (H10; data unchanged). Two memory files uncommitted.
-- **All 20 `main` branches equal GitHub's** (2026-12-04).
-- wazmrt's `main` is `18bfd95` (2026-12-04: an assembler round-trip check, memory); one memory
-  file uncommitted. Still unreleased: its side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**, which
-  the owner's decision of 2026-12-02 replaced; it has not answered that decision in H47.
-- **H10, wazmrt (2026-12-04):** its generated copy of binaryang's definitions has the same
-  content but an old version label (3.0.4, binaryang is 4.2.0), so its diff check fails. The
-  check is not in its CI. wazmrt's next step: regenerate in a commit of its own.
-- H6: wasmrt answered done (2026-12-04). Left on H6: wasmtk's H6.5b.
-- Only on the drive: rsxtk `wasmrt-switch` (1 commit: rsxtk runs on `wasmrt-core`); wasmtk
+- **wasmrt released 5.0.0 to 5.0.3** (5.0.0 and 5.0.1 on 2026-12-02; 5.0.2 and 5.0.3 on
+  2026-12-04). Read back for 5.0.3: the tag on GitHub; `wasmrt`, `wasmrt-core`, `wasmrt-capi`
+  at 5.0.3 on crates.io; the page published, with "Tested on" lines for `win-x64` and
+  `linux-x64` (WSL). 5.0.0 ships H47 and C62; 5.0.2 a faster dispatch and GC fields stored at
+  their declared widths; 5.0.3 drops a build flag. Not read: the 5.0.2 page. `main` `2c99b72`.
+- **All 20 `main` branches equal GitHub's** (2026-12-04, evening).
+- **The contract's pen moved to wasmrt** (owner, 2026-12-04, in wasmrt's session; C64): wasmrt
+  now leads the shared contract, wazmrt agreed, v47 is wazmrt's last version and v48 wasmrt's
+  first. Earlier workspace notes that say "wazmrt holds the pen" are history.
+- **C65, rsxtk → wasmrt (2026-12-04):** rsxtk measured its port to `wasmrt-core` 5.0.3 against
+  wasmtime on `win-x64` and `linux-x64`: compute is 6 to 60 times slower. It asks wasmrt to
+  investigate. Not answered yet. rsxtk's `wasmrt-switch` is 3 commits, only on the drive.
+- wazmrt's `main` is `d80ab91` (review rounds 9 and 10; its definitions copy regenerated, so
+  H10 is done on its side); 6 files uncommitted (round 11 in progress). Still unreleased: its
+  side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**,
+  which the owner's decision of 2026-12-02 replaced; it has not answered that in H47.
+- H10: both runtimes re-labelled their copies of binaryang's definitions to 4.2.0 (data
+  unchanged). Left on H10: wasmtk. H6: wasmrt answered done; left: wasmtk's H6.5b.
+- Closed 2026-12-04 by their creators: C56 and C57 (rsxtk, verified on 5.0.3); C63 (wasmrt).
+- Only on the drive: rsxtk `wasmrt-switch` (3 commits: rsxtk runs on `wasmrt-core`); wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
 - **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
   uncommitted; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`

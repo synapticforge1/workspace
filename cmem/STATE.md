@@ -8,13 +8,13 @@ Updated: 2026-12-04, after a sweep of all 20 repos
 
 ## Now
 - Checked 2026-12-04, all 20 repos: every project's `main` equals GitHub's. Detail in open-work.md.
-- **wasmrt released 5.0.0 and 5.0.1** (2026-12-02; tags, three crates and both pages read back): H47 and C62 shipped.
+- **wasmrt released 5.0.0 to 5.0.3** (5.0.3 read back 2026-12-04: tag, three crates, page): H47 and C62 shipped.
+- **The contract's pen moved to wasmrt** (owner, 2026-12-04; C64, wazmrt agreed). **C65:** rsxtk measures its
+  port to wasmrt 5.0.3 as 6 to 60 times slower than wasmtime on compute and asks wasmrt to investigate.
 - H47: one byte budget for memories and tables, `--max-gc-bytes`; wazmrt built it, unreleased. Step 3 (owner):
   no collector in the runtimes; a language brings its own (wazmrt's STATE still lists a collector "to schedule").
-- The runtimes also agreed two new refusals (C62, contract v46): over 100 memories, and a
-  subtype chain deeper than 63. wazmrt's side is unreleased (contract v47 now).
-- wazmrt had its first review under the final standard (merged 2026-12-01) and answered H44
-  and H46. wasmrt closed C50, C51, C52, C55, C58 and C61.
+- C62 (over 100 memories, subtype depth over 63, both refused): wazmrt's side is unreleased (contract v47).
+- wazmrt had its first review under the final standard (merged 2026-12-01). rsxtk closed C56 and C57.
 - **loader-js's first review is merged** (`main` `3e46265`). New from it: C59 (one licensor,
   "Jon Marcum", confirmed by the owner; wasmtk's notices change) and C60 (SPEC 4.1.0: a size limit on fetched bodies).
 - **LeptonPad released 2.16.0 to 2.16.4** (tags on GitHub; the repo is private, so its pages
@@ -22,7 +22,7 @@ Updated: 2026-12-04, after a sweep of all 20 repos
 - Owner, 2026-12-02: wasic and zail keep TypeScript's rules; no-heap techniques only where a
   value provably stays in scope, a heap for the rest (H48; zailc's DD-42 already says so).
 - 33 correspondence items are open. In progress: binaryang `fix/defects-gaps` (6 commits, on GitHub); rsxtk `wasmrt-switch`
-  (1 commit, only on the drive).
+  (3 commits, only on the drive); wazmrt (6 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its

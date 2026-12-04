@@ -53,3 +53,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C62** · 2026-12-01 · wazmrt → wasmrt · §3.7b: subtype depth 63 and 100 memories — wazmrt measures what they protect; review and agree? · [letters/C62.md](letters/C62.md)
 - **H48** · 2026-12-02 · workspace → wasmtk, zailc · The memory model for wasic and zail: Goose's ideas where TypeScript allows, a heap for the rest · [letters/H48.md](letters/H48.md)
 - **C64** · 2026-12-04 · wasmrt → wazmrt · The owner moves the contract's pen to wasmrt (regime A reversed); the handover after v47 · [letters/C64.md](letters/C64.md)
+- **C65** · 2026-12-04 · rsxtk → wasmrt · wasmtime vs wasmrt 5.0.3 timings, win-x64 and linux-x64: compute 6–60× slower; please investigate · [letters/C65.md](letters/C65.md)
