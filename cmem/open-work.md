@@ -19,7 +19,8 @@ Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and
   first. Earlier workspace notes that say "wazmrt holds the pen" are history.
 - **C65, rsxtk → wasmrt (2026-12-04):** rsxtk measured its port to `wasmrt-core` 5.0.3 against
   wasmtime on `win-x64` and `linux-x64`: compute is 6 to 60 times slower. It asks wasmrt to
-  investigate. Not answered yet. rsxtk's `wasmrt-switch` is 3 commits, only on the drive.
+  investigate. Not answered yet. rsxtk's `wasmrt-switch` is 6 commits, now on GitHub
+  (`c231034`), not merged: by rsxtk's STATE the switch waits on the owner. rsxtk answered H44.
 - wazmrt's `main` is `d80ab91` (review rounds 9 and 10; its definitions copy regenerated, so
   H10 is done on its side); 6 files uncommitted (round 11 in progress). Still unreleased: its
   side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**,
@@ -27,7 +28,7 @@ Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and
 - H10: both runtimes re-labelled their copies of binaryang's definitions to 4.2.0 (data
   unchanged). Left on H10: wasmtk. H6: wasmrt answered done; left: wasmtk's H6.5b.
 - Closed 2026-12-04 by their creators: C56 and C57 (rsxtk, verified on 5.0.3); C63 (wasmrt).
-- Only on the drive: rsxtk `wasmrt-switch` (3 commits: rsxtk runs on `wasmrt-core`); wasmtk
+- Only on the drive: wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
 - **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
   uncommitted; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`

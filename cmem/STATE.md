@@ -22,7 +22,7 @@ Updated: 2026-12-04, after a sweep of all 20 repos
 - Owner, 2026-12-02: wasic and zail keep TypeScript's rules; no-heap techniques only where a
   value provably stays in scope, a heap for the rest (H48; zailc's DD-42 already says so).
 - 33 correspondence items are open. In progress: binaryang `fix/defects-gaps` (6 commits, on GitHub); rsxtk `wasmrt-switch`
-  (3 commits, only on the drive); wazmrt (6 files uncommitted).
+  (6 commits, on GitHub; the switch waits on the owner); wazmrt (6 files uncommitted).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its
