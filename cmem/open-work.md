@@ -5,8 +5,25 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-07, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
+
+- **2026-12-07, before travel:**
+  - Commits on no remote: workspace `main` 1; wasmrt `main` 1 (`29315da`); rsxtk
+    `review/wasmrt-switch` 2.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
+  - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
+  - Each of these lives only on the drive. Each project commits and pushes its own, on the owner's words.
+  - The Intel Mac's clones hold nothing the drive lacks. The `linux-x64` guest did not answer SSH, so
+    its clones and `~/zilc` are unread.
+- **C66 (rsxtk → wasmrt):** S1 (a security finding), H1 and H2 were fixed in wasmrt's tree on
+  2026-12-04 and are not yet released. rsxtk verifies after the release. **C67 (wasmrt → binaryang):** answered. binaryang
+  merges `fix/defects-gaps` (22 commits, on GitHub), releases, and sends the tag.
+- **The contract (C64):** wasmrt wrote v48, v49 and v50. v49 is the owner's: a `proc_exit` status
+  is 0..=125, and anything else exits 1, as in wasmtime. wazmrt mirrors v48 and v49 and builds v49.
+- **C65:** wasmrt built four speedups, which are unreleased, and moved wasmrt-core to `opt-level` 3
+  (owner). The register-machine design waits on the owner.
+- binaryang answered H46 (a `test-inputs.txt`) and C59.
 
 - **wasmrt released 5.0.0 to 5.0.3** (5.0.0 and 5.0.1 on 2026-12-02; 5.0.2 and 5.0.3 on
   2026-12-04). Read back for 5.0.3: the tag on GitHub; `wasmrt`, `wasmrt-core`, `wasmrt-capi`
@@ -30,8 +47,8 @@ Measured 2026-12-04, every repo against GitHub (`ls-remote`). Earlier closed and
 - Closed 2026-12-04 by their creators: C56 and C57 (rsxtk, verified on 5.0.3); C63 (wasmrt).
 - Only on the drive: wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
-- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (6 commits, 1 file
-  uncommitted; it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`
+- **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (22 commits as of 2026-12-07;
+  it holds binaryang's H44 answer); zilc `wip/cp10-partial` (1); LeptonPad `dev`
   (2 memory commits after 2.16.4).
 - **H47, the shared budget:** both runtimes agreed and built steps 1 and 2 (8 bytes per table
   entry, `--max-gc-bytes`). (Decided 2026-12-02, step 3: no

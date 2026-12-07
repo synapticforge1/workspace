@@ -54,3 +54,5 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **H48** · 2026-12-02 · workspace → wasmtk, zailc · The memory model for wasic and zail: Goose's ideas where TypeScript allows, a heap for the rest · [letters/H48.md](letters/H48.md)
 - **C64** · 2026-12-04 · wasmrt → wazmrt · The owner moves the contract's pen to wasmrt (regime A reversed); the handover after v47 · [letters/C64.md](letters/C64.md)
 - **C65** · 2026-12-04 · rsxtk → wasmrt · wasmtime vs wasmrt 5.0.3 timings, win-x64 and linux-x64: compute 6–60× slower; please investigate · [letters/C65.md](letters/C65.md)
+- **C66** · 2026-12-04 · rsxtk → wasmrt · wasmrt-core 5.0.3: a dir fd follows a rename out of the preopen (S1); a grow aborts (H1); frames unbudgeted (H2) · [letters/C66.md](letters/C66.md)
+- **C67** · 2026-12-04 · wasmrt → binaryang · wasmrt ports binaryang's wat2wasm / wasm2wat / wasm-opt to Rust; binaryang is the reference; four questions · [letters/C67.md](letters/C67.md)

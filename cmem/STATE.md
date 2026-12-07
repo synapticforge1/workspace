@@ -1,13 +1,29 @@
 # STATE: synapticforge1 workspace
 
-Updated: 2026-12-04, after a sweep of all 20 repos
+Updated: 2026-12-07, after a sweep of all 20 repos (ready to travel)
 
 ## Version
 - The repository `synapticforge1/workspace` (public); nothing is released from it.
 - Working branch: main
 
 ## Now
-- Checked 2026-12-04, all 20 repos: every project's `main` equals GitHub's. Detail in open-work.md.
+- Checked 2026-12-07, all 20 repos (`ls-remote`). Not on GitHub: workspace `main` (1 commit, `efdeed7`,
+  plus this sweep uncommitted); wasmrt `main` (1 commit, `29315da`, W17 and C67); rsxtk
+  `review/wasmrt-switch` (2 commits). Uncommitted: wazmrt (`cmem/STATE.md`), loader-dotnet
+  (`cmem/working-rules.md`). Every other `main` equals GitHub's. All of it travels on the drive.
+- Test clones, 2026-12-07: every Intel Mac clone head is in the drive's repos (nothing to collect).
+  The guest did not answer SSH, so its clones and `~/zilc` were not read.
+- **New letters (2026-12-04):** C66, rsxtk → wasmrt: S1, a directory fd follows a rename out of the
+  preopen (a security finding); H1, a grow aborts; H2, frames unbudgeted. wasmrt answered: all three are
+  fixed in its tree and **not released yet** (H2 is contract v50). C67, wasmrt → binaryang: wasmrt ports
+  wat2wasm, wasm2wat and wasm-opt to Rust, with binaryang's bytes as the reference. binaryang answered all
+  four questions: it will merge `fix/defects-gaps`, release, and send the tag for wasmrt to pin.
+- **The contract:** wasmrt wrote v48 (it leads), v49 (owner: `proc_exit` statuses 0..=125 pass, any other
+  exits 1, as wasmtime does) and v50; wazmrt is asked to mirror v48 and v49 and build v49 (C64).
+- **C65:** wasmrt answered: four speedups built, unreleased; `opt-level` 3 for wasmrt-core (owner:
+  "opt-level 3 is optimal for speed of execution"); a register-machine design goes to the owner.
+- binaryang answered H46 (its `test-inputs.txt` lists `upstream/binaryen/test`, proved on arm-mac) and
+  C59 (its two texts change after wasmtk's notices do). `fix/defects-gaps` is 22 commits, on GitHub.
 - **wasmrt released 5.0.0 to 5.0.3** (5.0.3 read back 2026-12-04: tag, three crates, page): H47 and C62 shipped.
 - **The contract's pen moved to wasmrt** (owner, 2026-12-04; C64, wazmrt agreed). **C65:** rsxtk measures its
   port to wasmrt 5.0.3 as 6 to 60 times slower than wasmtime on compute and asks wasmrt to investigate.
@@ -21,8 +37,8 @@ Updated: 2026-12-04, after a sweep of all 20 repos
   were not read). It answered H44 and H46; `host.ts` is on its `main`.
 - Owner, 2026-12-02: wasic and zail keep TypeScript's rules; no-heap techniques only where a
   value provably stays in scope, a heap for the rest (H48; zailc's DD-42 already says so).
-- 33 correspondence items are open. In progress: binaryang `fix/defects-gaps` (6 commits, on GitHub); rsxtk `wasmrt-switch`
-  (6 commits, on GitHub; the switch waits on the owner); wazmrt (6 files uncommitted).
+- 35 correspondence items are open. In progress: binaryang `fix/defects-gaps`; rsxtk `review/wasmrt-switch`
+  (the switch waits on the owner); zilc `wip/cp10-partial`; LeptonPad `dev` (2 memory commits).
 - Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
 - 2026-11-27/28, test machines (machine-setup.md, platforms.md): the drive is on the arm64 Mac;
   the Intel Mac reaches it over SSH (a Thunderbolt cable between the Macs, Screen Sharing for its
