@@ -10,7 +10,9 @@ Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and
 
 - **2026-12-10, only on the drive:**
   - wasmrt `main`, 1 commit (`29315da`), and one untracked file `._target`.
-  - binaryang `fix/defects-gaps`, 3 commits past GitHub's; `opt/below-upstream`, 56 commits, no remote.
+  - binaryang `fix/defects-gaps`, 3 commits past GitHub's; `opt/below-upstream`, 71 commits, no remote.
+  - wasmtk `review/2026-12-10`, 4 commits and 7 uncommitted files; zailc
+    `chore/direction-2026-12-10`, 3 commits.
   - rsxtk `review/wasmrt-switch`, 2 commits. ProgrammingLanguageExamples `move-in`, 16 commits.
   - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
@@ -22,7 +24,8 @@ Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and
   - All of H37 to H46 answered: wasmrt, loader-js, LeptonPad. wazmrt: all but H37 (its review ran; no
     bullet). binaryang: all but H37; its H44 text is on `fix/defects-gaps`, not `main`.
   - rsxtk: H46 missing; its H44 text is on `wasmrt-switch`, not `main`.
-  - zailc: H37, H46 missing (H44 is in its `main`; no bullet). wasmtk: H44, H46 missing.
+  - zailc: H37 missing. wasmtk: none missing. Both answered H44 and H46 on 2026-12-10, on work
+    branches that are not yet on GitHub or in `main`.
   - zilc, S3D: H44, H46 missing. loader-c, loader-jvm: H44, H46 missing (loader-jvm also H45).
   - No answer to any of H37 to H46, no session since 2026-11-10: loader-dart, -dotnet, -go, -py, -rs,
     -v. loader-zig (last session 2026-11-27): none answered either. H40 (testing tiers): only
@@ -41,21 +44,13 @@ Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and
   at 5.0.3 on crates.io; the page published, with "Tested on" lines for `win-x64` and
   `linux-x64` (WSL). 5.0.0 ships H47 and C62; 5.0.2 a faster dispatch and GC fields stored at
   their declared widths; 5.0.3 drops a build flag. Not read: the 5.0.2 page. `main` `2c99b72`.
-- **All 20 `main` branches equal GitHub's** (2026-12-04, evening).
 - **The contract's pen moved to wasmrt** (owner, 2026-12-04, in wasmrt's session; C64): wasmrt
   now leads the shared contract, wazmrt agreed, v47 is wazmrt's last version and v48 wasmrt's
   first. Earlier workspace notes that say "wazmrt holds the pen" are history.
-- **C65, rsxtk → wasmrt (2026-12-04):** rsxtk measured its port to `wasmrt-core` 5.0.3 against
-  wasmtime on `win-x64` and `linux-x64`: compute is 6 to 60 times slower. It asks wasmrt to
-  investigate. Not answered yet. rsxtk's `wasmrt-switch` is 6 commits, now on GitHub
-  (`c231034`), not merged: by rsxtk's STATE the switch waits on the owner. rsxtk answered H44.
-- wazmrt's `main` is `d80ab91` (review rounds 9 and 10; its definitions copy regenerated, so
-  H10 is done on its side); 6 files uncommitted (round 11 in progress). Still unreleased: its
-  side of H47 and C62. **Its STATE still says "H47 step 3 (a GC collector) to schedule"**,
-  which the owner's decision of 2026-12-02 replaced; it has not answered that in H47.
-- H10: both runtimes re-labelled their copies of binaryang's definitions to 4.2.0 (data
-  unchanged). Left on H10: wasmtk. H6: wasmrt answered done; left: wasmtk's H6.5b.
-- Closed 2026-12-04 by their creators: C56 and C57 (rsxtk, verified on 5.0.3); C63 (wasmrt).
+- rsxtk answered H44 (2026-12-04); its switch to wasmrt waits on the owner (rsxtk's STATE).
+- wazmrt (`main` `256f795`): still unreleased, its side of H47 and C62. **Its STATE still says
+  "H47 step 3 (a GC collector) to schedule"**, against the owner's decision of 2026-12-02.
+- H10: both runtimes done (labels to 4.2.0); left: wasmtk. H6: left: wasmtk's H6.5b.
 - Only on the drive: wasmtk
   `test/cross-runtime-wazmrt-wasmrt` (on GitHub under a `wip/` prefix).
 - **Work branches on GitHub, not merged:** binaryang `fix/defects-gaps` (22 commits as of 2026-12-07;
@@ -104,6 +99,10 @@ Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and
   name both purges.
 - (Decided 2026-12-02: the memory model for wasic and zail is Goose's ideas where TypeScript's
   rules allow and a heap for the rest — letter H48. Its answers feed the question below.)
+- **zailc's direction changed (owner, 2026-12-10, zailc DD-52): the zail language is retired.**
+  zailc archived DD-42 and DD-44 to DD-47. H48 now concerns wasic alone, and the I17 question
+  below no longer involves zailc: to confirm with the owner, then close I17. Older notes in this
+  file that call zailc a language project are history.
 - **zail and wasic: one definition of TypeScript-syntax semantics, or two?** (divergence I17,
   2026-11-07) zail's grammar is now TypeScript's syntax; wasmtk's `wasic` compiles TypeScript too.
   Both chose `number` = f64; integers, indexes, division and strings are chosen separately. Shared

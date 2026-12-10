@@ -44,7 +44,6 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C49** · 2026-11-20 · wasmtk → loader-js first, every repo quoting a wasmtk id · history rewritten a 3rd time; stamp → `5ea81976` · [letters/C49.md](letters/C49.md)
 - **H44** · 2026-11-27 · workspace → every project · "push" no longer merges; "merge to main" is its own word · [letters/H44.md](letters/H44.md)
 - **C53** · 2026-11-27 · zilc → workspace · what zilc's sarcasm port needs on a platform-check machine (x86_64 Linux guest) · [letters/C53.md](letters/C53.md)
-- **C54** · 2026-11-27 · zailc → workspace · The owner's "push" and "merge to main", and branch pruning, for rule 12 · [letters/C54.md](letters/C54.md)
 - **H45** · 2026-11-28 · workspace → loader-jvm · The JDK standard is Temurin 25 with `--release 17`; loader-jvm builds for 24 · [letters/H45.md](letters/H45.md)
 - **H46** · 2026-11-29 · workspace → every project · Platform checks run in a test clone; `tools/test-clone.ts` keeps it in step with the drive · [letters/H46.md](letters/H46.md)
 - **H47** · 2026-11-30 · workspace → wasmrt, wazmrt · One byte budget for memories and tables; GC heap in bytes; a collector before it joins · [letters/H47.md](letters/H47.md)
