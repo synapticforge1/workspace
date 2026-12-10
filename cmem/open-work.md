@@ -5,17 +5,28 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-07, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
-- **2026-12-07, before travel:**
-  - Commits on no remote: workspace `main` 1; wasmrt `main` 1 (`29315da`); rsxtk
-    `review/wasmrt-switch` 2.
+- **2026-12-10, only on the drive:**
+  - wasmrt `main`, 1 commit (`29315da`), and one untracked file `._target`.
+  - binaryang `fix/defects-gaps`, 3 commits past GitHub's; `opt/below-upstream`, 56 commits, no remote.
+  - rsxtk `review/wasmrt-switch`, 2 commits. ProgrammingLanguageExamples `move-in`, 16 commits.
   - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
-  - Each of these lives only on the drive. Each project commits and pushes its own, on the owner's words.
-  - The Intel Mac's clones hold nothing the drive lacks. The `linux-x64` guest did not answer SSH, so
-    its clones and `~/zilc` are unread.
+  - Each project commits and pushes its own, on the owner's words.
+- **`ProgrammingLanguageExamples`, a 21st repo** (2026-12-09): on GitHub with one commit; its memory
+  (`cmem/`, a memory-guide STATE) is on `move-in`. Not in the workspace's records, the letter lists
+  or the test clones. Owner: does it join the workspace's projects?
+- **Who follows the newer rules, 2026-12-10** (answers in the letters; H44 also read in each `main`):
+  - All of H37 to H46 answered: wasmrt, loader-js, LeptonPad. wazmrt: all but H37 (its review ran; no
+    bullet). binaryang: all but H37; its H44 text is on `fix/defects-gaps`, not `main`.
+  - rsxtk: H46 missing; its H44 text is on `wasmrt-switch`, not `main`.
+  - zailc: H37, H46 missing (H44 is in its `main`; no bullet). wasmtk: H44, H46 missing.
+  - zilc, S3D: H44, H46 missing. loader-c, loader-jvm: H44, H46 missing (loader-jvm also H45).
+  - No answer to any of H37 to H46, no session since 2026-11-10: loader-dart, -dotnet, -go, -py, -rs,
+    -v. loader-zig (last session 2026-11-27): none answered either. H40 (testing tiers): only
+    loader-c and loader-jvm answered.
 - **C66 (rsxtk → wasmrt):** S1 (a security finding), H1 and H2 were fixed in wasmrt's tree on
   2026-12-04 and are not yet released. rsxtk verifies after the release. **C67 (wasmrt → binaryang):** answered. binaryang
   merges `fix/defects-gaps` (22 commits, on GitHub), releases, and sends the tag.
