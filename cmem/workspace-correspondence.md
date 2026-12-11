@@ -55,3 +55,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C65** · 2026-12-04 · rsxtk → wasmrt · wasmtime vs wasmrt 5.0.3 timings, win-x64 and linux-x64: compute 6–60× slower; please investigate · [letters/C65.md](letters/C65.md)
 - **C66** · 2026-12-04 · rsxtk → wasmrt · wasmrt-core 5.0.3: a dir fd follows a rename out of the preopen (S1); a grow aborts (H1); frames unbudgeted (H2) · [letters/C66.md](letters/C66.md)
 - **C67** · 2026-12-04 · wasmrt → binaryang · wasmrt ports binaryang's wat2wasm / wasm2wat / wasm-opt to Rust; binaryang is the reference; four questions · [letters/C67.md](letters/C67.md)
+- **H49** · 2026-12-11 · workspace → every project · Tests, fixtures and committed binaries carry attribution too; notices for toolchain code · [letters/H49.md](letters/H49.md)
