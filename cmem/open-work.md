@@ -11,8 +11,8 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
 - **2026-12-17, only on the drive** (every `main` equals GitHub's):
   - binaryang `fix/defects-gaps`, 210 commits, 188 past GitHub's.
   - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 2 commits.
-  - ProgrammingLanguageExamples `move-in`, 44 commits and 24 uncommitted files.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 2 paths.
+  - ProgrammingLanguageExamples `move-in`, 45 commits and 30 uncommitted files.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 8 paths (on `feat/o10-layout`).
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own, on the owner's words.
 - **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
