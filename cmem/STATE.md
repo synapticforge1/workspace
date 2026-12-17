@@ -1,16 +1,16 @@
 # STATE: synapticforge1 workspace
 
-Updated: 2026-12-10, after a sweep of all 21 repos
+Updated: 2026-12-16, after a sweep of all 21 repos
 
 ## Version
 - The repository `synapticforge1/workspace` (public); nothing is released from it.
 - Working branch: main
 
 ## Now
-- Checked 2026-12-10, 21 repos (`ls-remote`). Every `main` equals GitHub's except wasmrt's (1 commit,
+- Checked 2026-12-16, 21 repos (`ls-remote`). Every `main` equals GitHub's except wasmrt's (1 commit,
   `29315da`, drive only). Detail, and what else is only on the drive, in open-work.md.
-- **A 21st repository: `ProgrammingLanguageExamples`** (2026-12-09; work on `move-in`, 16 commits, drive only).
-  It is in no workspace record or letter list yet: for the owner to say whether it joins.
+- `ProgrammingLanguageExamples` (the 21st repo): `move-in` is 40 commits, drive only, 332 files uncommitted.
+  It now writes letters (C68), but is in no workspace project list yet: for the owner to say whether it joins.
 - **zailc changed direction (owner, 2026-12-10, in zailc's session): the zail language is retired.** zailc
   is now Zig and Fil-C compiler technology for C, C++, Zig and languages compiling to LLVM IR or C. Its work
   is on `chore/direction-2026-12-10` (3 commits, drive only). So H48 now concerns wasic alone.
@@ -23,10 +23,11 @@ Updated: 2026-12-10, after a sweep of all 21 repos
   C65: wasmrt built four speedups, unreleased; a register-machine design waits on the owner.
 - H47: wasmrt released it (5.0.0). wazmrt built steps 1 and 2, unreleased, as is its side of C62; its STATE
   still lists a collector "to schedule" against the owner's step 3 decision (no collector in the runtimes).
-- wasmtk (`review/2026-12-10`, 4 commits, drive only, 7 files uncommitted): answered C59 (its notices
-  read "Jon Marcum"), H44 and H46; an H48 design draft is in its tree, not yet in the letter.
-- LeptonPad is at 2.16.4 (its pages not read: private). 34 correspondence items are open (zailc closed C54).
-- Bun 1.4.5 is the installed version on the dev machine (Tooling rule 10).
+- wasmtk merged its work to `main` (`5e0bc79`, 2026-12-15, on GitHub): its notices read "Jon Marcum" (C59),
+  H44 and H46 are in `main`. No H48 answer in the letter yet. C69 is its DRAFT for a 4.0.0, not released.
+- New since 2026-12-10: H49 (tests and committed binaries carry attribution; every project), C68
+  (ProgrammingLanguageExamples → loader-rs, wasmrt: a loader `.wasm` on wasmrt-core, a Nushell plugin), C69.
+- LeptonPad is at 2.16.4 (pages not read: private). 37 items are open. Bun 1.4.5 is installed (rule 10).
 - Test machines (machine-setup.md, platforms.md). Owner: UTM on the Intel Mac; `win-x64` only on the Windows
   laptop; Linux distros as containers on one Ubuntu guest. zilc's stage check passes there (C53, zilc to close).
 - 2026-11-28, the JDK (owner): **Temurin 25 with `--release 17`**. Both Macs moved from 27 to

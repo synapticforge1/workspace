@@ -77,7 +77,11 @@ same tooling errors "pop up over and over" and cause unnecessary rework.
    TS script stays the one in use. **No host Python** (a Store stub that hangs; Python once brought
    cp1252 stdout and a second escape pass) — pixi's interpreter in loader-py is the only Python.
    **No COMMITTED bash, PowerShell or `.bat` scripts.** TypeScript scripts use `node:*`, web APIs
-   and `Bun.*`, never `Deno.*` or `jsr:` specifiers. The shell never authors file content (rule 2). CI YAML `run:` steps are the one accepted shell (binaryang, 2026-10-21:
+   and `Bun.*`, never `Deno.*` or `jsr:` specifiers.
+   (Owner, 2026-12-16: Nushell was weighed as the standard and NOT adopted — pre-1.0, a second
+   toolchain on every platform, and no faster: on the dev machine Bun 1.4.5 matched Nushell 0.117.0
+   at start-up and was about twice as fast on file and git work. Nushell is fine as the owner's
+   interactive shell in place of Git Bash; that changes no rule.) The shell never authors file content (rule 2). CI YAML `run:` steps are the one accepted shell (binaryang, 2026-10-21:
    a `run:` block only launches commands; its logic is TypeScript). The repos got here first —
    binaryang 2026-10-12 (toolchain off Deno by 2026-10-13), wasmtk/wasmrt/rsxtk 2026-10-21. The rule
    covers scripting, not a repo's product: Deno stays where JSR publishing needs it (binaryang,

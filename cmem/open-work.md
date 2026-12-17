@@ -5,15 +5,15 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-16, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
 - **2026-12-10, only on the drive:**
   - wasmrt `main`, 1 commit (`29315da`), and one untracked file `._target`.
   - binaryang `fix/defects-gaps`, 3 commits past GitHub's; `opt/below-upstream`, 71 commits, no remote.
-  - wasmtk `review/2026-12-10`, 4 commits and 7 uncommitted files; zailc
-    `chore/direction-2026-12-10`, 3 commits.
-  - rsxtk `review/wasmrt-switch`, 2 commits. ProgrammingLanguageExamples `move-in`, 16 commits.
+  - zailc `chore/direction-2026-12-10`, 3 commits. (wasmtk merged and pushed, 2026-12-15.)
+  - rsxtk `review/wasmrt-switch`, 2 commits. ProgrammingLanguageExamples `move-in`, 40 commits
+    and 332 uncommitted files.
   - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own, on the owner's words.
@@ -24,8 +24,8 @@ Measured 2026-12-10, every repo against GitHub (`ls-remote`). Earlier closed and
   - All of H37 to H46 answered: wasmrt, loader-js, LeptonPad. wazmrt: all but H37 (its review ran; no
     bullet). binaryang: all but H37; its H44 text is on `fix/defects-gaps`, not `main`.
   - rsxtk: H46 missing; its H44 text is on `wasmrt-switch`, not `main`.
-  - zailc: H37 missing. wasmtk: none missing. Both answered H44 and H46 on 2026-12-10, on work
-    branches that are not yet on GitHub or in `main`.
+  - zailc: H37 missing. wasmtk: none missing. Both answered H44 and H46 on 2026-12-10; wasmtk's are in
+    `main` (2026-12-15), zailc's on a work branch. H49 (2026-12-11) is new to every project.
   - zilc, S3D: H44, H46 missing. loader-c, loader-jvm: H44, H46 missing (loader-jvm also H45).
   - No answer to any of H37 to H46, no session since 2026-11-10: loader-dart, -dotnet, -go, -py, -rs,
     -v. loader-zig (last session 2026-11-27): none answered either. H40 (testing tiers): only
