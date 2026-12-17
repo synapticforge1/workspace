@@ -10,11 +10,11 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
 
 - **2026-12-17, only on the drive** (every `main` equals GitHub's):
   - binaryang `fix/defects-gaps`, 210 commits, 188 past GitHub's.
-  - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 2 commits.
-  - ProgrammingLanguageExamples `move-in`, 45 commits and 30 uncommitted files.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 8 paths (on `feat/o10-layout`).
+  - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 4 commits.
+  - ProgrammingLanguageExamples `move-in`, 45 commits and 44 uncommitted files.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 10 paths (on `feat/o10-layout`).
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
-  - Each project commits and pushes its own, on the owner's words.
+  - Each project commits and pushes its own.
 - **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
   machines are next set up: its test clone. (Owner, 2026-12-17, on its memory model: "it is like
   wasic's two parts" — the same two-part shape as wasic's under H48; no divergence row opened.)
@@ -36,14 +36,19 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   and `linux-x64` (WSL). Not read: the 5.1.0 page. 5.1.0 holds: C66's S1 (a security finding),
   H1, H2; C65's speedups (wasmrt's figures: 16 to 28 % faster than 5.0.3); `--preload` (C68,
   contract v51); v49, v50, v52. Earlier: 5.0.0 to 5.0.3 (2026-12-02 and -04; H47, C62).
-- **Waiting on rsxtk:** confirm C66 and close; re-measure C65 on 5.1.0. **On wazmrt:** its
+- **C66, rsxtk's re-review on 5.1.1 (2026-12-17):** S1, H1 (memories) and H2 verified fixed on
+  `win-x64` and `linux-x64`. Open with wasmrt: H3 (a table or a frame the host cannot give
+  aborts the process) and H4 (`fd_write` to a file gathers every iovec, outside any budget).
+  **For the owner, it touches H47:** rsxtk reads a table entry in wasmrt as 16 bytes, while
+  the agreed budget charges 8, so a run can hold about 3 times `--max-memory`, not 2.
+- **Waiting on rsxtk:** re-measure C65 on 5.1.0. **On wazmrt:** its
   contract copy is v47; mirror v48 to v52 and build v49 to v51 (C64). **On binaryang:** the
   merge, release and tag it promised wasmrt (C67). **On loader-rs:** C68.
 - The register-machine design (C65, item 6) waits on the owner in wasmrt's session.
 - **The contract's pen moved to wasmrt** (owner, 2026-12-04, in wasmrt's session; C64): wasmrt
   now leads the shared contract, wazmrt agreed, v47 is wazmrt's last version and v48 wasmrt's
   first. Earlier workspace notes that say "wazmrt holds the pen" are history.
-- rsxtk answered H44 (2026-12-04); its switch to wasmrt waits on the owner (rsxtk's STATE).
+- rsxtk's switch to wasmrt waits on the owner (rsxtk's STATE).
 - wazmrt (`main` `256f795`): still unreleased, its side of H47 and C62. **Its STATE still says
   "H47 step 3 (a GC collector) to schedule"**, against the owner's decision of 2026-12-02.
 - H10: both runtimes done (labels to 4.2.0); left: wasmtk. H6: left: wasmtk's H6.5b.
@@ -61,7 +66,6 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
 - **Unreleased in the runtimes:** the H47 budget and the two new refusals of C62 (over 100
   memories; subtype depth over 63). wasmrt 5.0.0 carries them; wazmrt's next release carries
   its side. Until both ship, the released runtimes differ on these.
-- **rsxtk closes C56 and C57** once it verifies on wasmrt 4.1.0 (no rsxtk session since).
 - **Uncommitted in the projects:** loader-dotnet 1 (the "Owner commands" section, since
   2026-11-10, now out of date — H44).
 - **Branches only on the drive, every one already merged into `main`:** loader-jvm
