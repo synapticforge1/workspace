@@ -46,6 +46,8 @@ Compiled 2026-09-20. Where the siblings disagree, the disagreement is named and 
 - **Copyright line:** one licensor, spelled "Jon Marcum" (owner, 2026-12-02: "We want to Keep "Jon Marcum""; 2026-11-30: the two spellings are one
   person, "we should correct the locations where this differs"). wasmtk's three notices change (letter C59);
   the year stays the year of first publication.
+  **Exception, go4mini** (owner, 2026-12-17, its DD-16; letter C70): `LICENSE` is BSD 3-Clause naming
+  "synapticforge1", to match Go and TinyGo, not the MIT text, the triad or "Jon Marcum".
 - **Third-party code**: "looking at" is free; copying or porting needs the Adoption Checklist and a
   Component Ledger entry first (`third_party/LICENSES.md`). A compliant repository is not a
   compliant distribution — check what the build installs.

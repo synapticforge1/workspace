@@ -5,21 +5,22 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-16, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
 
-- **2026-12-10, only on the drive:**
-  - wasmrt `main`, 1 commit (`29315da`), and one untracked file `._target`.
-  - binaryang `fix/defects-gaps`, 3 commits past GitHub's; `opt/below-upstream`, 71 commits, no remote.
-  - zailc `chore/direction-2026-12-10`, 3 commits. (wasmtk merged and pushed, 2026-12-15.)
-  - rsxtk `review/wasmrt-switch`, 2 commits. ProgrammingLanguageExamples `move-in`, 40 commits
-    and 332 uncommitted files.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
+- **2026-12-17, only on the drive** (every `main` equals GitHub's):
+  - binaryang `fix/defects-gaps`, 210 commits, 188 past GitHub's.
+  - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 2 commits.
+  - ProgrammingLanguageExamples `move-in`, 44 commits and 24 uncommitted files.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 2 paths.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own, on the owner's words.
-- **`ProgrammingLanguageExamples`, a 21st repo** (2026-12-09): on GitHub with one commit; its memory
-  (`cmem/`, a memory-guide STATE) is on `move-in`. Not in the workspace's records, the letter lists
-  or the test clones. Owner: does it join the workspace's projects?
+- **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
+  machines are next set up: its test clone. (Owner, 2026-12-17, on its memory model: "it is like
+  wasic's two parts" — the same two-part shape as wasic's under H48; no divergence row opened.)
+- **ProgrammingLanguageExamples joined** (owner, 2026-12-17): in projects.md; H50 asks it for the
+  every-project letters, its platforms, and its licence and attribution (no `LICENSE` file is
+  tracked on `move-in`). To do when the test machines are next set up: its test clone.
 - **Who follows the newer rules, 2026-12-10** (answers in the letters; H44 also read in each `main`):
   - All of H37 to H46 answered: wasmrt, loader-js, LeptonPad. wazmrt: all but H37 (its review ran; no
     bullet). binaryang: all but H37; its H44 text is on `fix/defects-gaps`, not `main`.
@@ -30,20 +31,15 @@ Measured 2026-12-16, every repo against GitHub (`ls-remote`). Earlier closed and
   - No answer to any of H37 to H46, no session since 2026-11-10: loader-dart, -dotnet, -go, -py, -rs,
     -v. loader-zig (last session 2026-11-27): none answered either. H40 (testing tiers): only
     loader-c and loader-jvm answered.
-- **C66 (rsxtk → wasmrt):** S1 (a security finding), H1 and H2 were fixed in wasmrt's tree on
-  2026-12-04 and are not yet released. rsxtk verifies after the release. **C67 (wasmrt → binaryang):** answered. binaryang
-  merges `fix/defects-gaps` (22 commits, on GitHub), releases, and sends the tag.
-- **The contract (C64):** wasmrt wrote v48, v49 and v50. v49 is the owner's: a `proc_exit` status
-  is 0..=125, and anything else exits 1, as in wasmtime. wazmrt mirrors v48 and v49 and builds v49.
-- **C65:** wasmrt built four speedups, which are unreleased, and moved wasmrt-core to `opt-level` 3
-  (owner). The register-machine design waits on the owner.
-- binaryang answered H46 (a `test-inputs.txt`) and C59.
-
-- **wasmrt released 5.0.0 to 5.0.3** (5.0.0 and 5.0.1 on 2026-12-02; 5.0.2 and 5.0.3 on
-  2026-12-04). Read back for 5.0.3: the tag on GitHub; `wasmrt`, `wasmrt-core`, `wasmrt-capi`
-  at 5.0.3 on crates.io; the page published, with "Tested on" lines for `win-x64` and
-  `linux-x64` (WSL). 5.0.0 ships H47 and C62; 5.0.2 a faster dispatch and GC fields stored at
-  their declared widths; 5.0.3 drops a build flag. Not read: the 5.0.2 page. `main` `2c99b72`.
+- **wasmrt 5.1.0 and 5.1.1 released** (2026-12-17). Read back for 5.1.1: the tag; `wasmrt`,
+  `wasmrt-core`, `wasmrt-capi` at 5.1.1 on crates.io; the page, with "Tested on" for `win-x64`
+  and `linux-x64` (WSL). Not read: the 5.1.0 page. 5.1.0 holds: C66's S1 (a security finding),
+  H1, H2; C65's speedups (wasmrt's figures: 16 to 28 % faster than 5.0.3); `--preload` (C68,
+  contract v51); v49, v50, v52. Earlier: 5.0.0 to 5.0.3 (2026-12-02 and -04; H47, C62).
+- **Waiting on rsxtk:** confirm C66 and close; re-measure C65 on 5.1.0. **On wazmrt:** its
+  contract copy is v47; mirror v48 to v52 and build v49 to v51 (C64). **On binaryang:** the
+  merge, release and tag it promised wasmrt (C67). **On loader-rs:** C68.
+- The register-machine design (C65, item 6) waits on the owner in wasmrt's session.
 - **The contract's pen moved to wasmrt** (owner, 2026-12-04, in wasmrt's session; C64): wasmrt
   now leads the shared contract, wazmrt agreed, v47 is wazmrt's last version and v48 wasmrt's
   first. Earlier workspace notes that say "wazmrt holds the pen" are history.

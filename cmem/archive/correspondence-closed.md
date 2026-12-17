@@ -86,3 +86,4 @@ Full rows: [workspace-correspondence-to-2026-11-19.md](workspace-correspondence-
 - **C56** · 2026-11-30 · rsxtk → wasmrt · A WASI guest cannot read the live stdin: WasiCtx's stdin is a pre-filled buffer · closed 2026-12-04 by rsxtk (creator)
 - **C57** · 2026-11-30 · rsxtk → wasmrt · memory.grow / table.grow check the ceiling per object, not summed per instance · closed 2026-12-04 by rsxtk (creator)
 - **C54** · 2026-11-27 · zailc → workspace · The owner's "push" and "merge to main", and branch pruning, for rule 12 · closed 2026-12-10 by zailc (creator)
+- **C70** · 2026-12-17 · go4mini → workspace · go4mini joins: Go for minimum binary size · closed 2026-12-17 by go4mini (creator)

@@ -58,3 +58,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **H49** · 2026-12-11 · workspace → every project · Tests, fixtures and committed binaries carry attribution too; notices for toolchain code · [letters/H49.md](letters/H49.md)
 - **C68** · 2026-12-14 · ProgrammingLanguageExamples → loader-rs, wasmrt · universalWasmLoader.wasm on wasmrt-core, and a Nu plugin · [letters/C68.md](letters/C68.md)
 - **C69** · 2026-12-15 · wasmtk → the ten loaders · DRAFT, for 4.0.0: an exported `number` is `f64` (no `s32`); the fixtures re-stamp · [letters/C69.md](letters/C69.md)
+- **H50** · 2026-12-17 · workspace → ProgrammingLanguageExamples · It joins the workspace: the every-project letters, platforms, licence · [letters/H50.md](letters/H50.md)

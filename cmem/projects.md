@@ -103,6 +103,11 @@ namespace is tied to the account that verified it.
   - registry / package name: none (proprietary PWA at leptonpad.com; deploys from `main` through its host,
     re-pointed 2026-10-26)
   - left to do: —
+- **ProgrammingLanguageExamples** (joined 2026-12-17, owner; letter H50)
+  - GitHub (`origin`): synapticforge1/ProgrammingLanguageExamples (created 2026-12-09)
+  - registry / package name: none; nothing released
+  - what it is: Rosetta Code tasks, one folder per task, each to hold a verified program in 25 languages
+  - left to do: its answers to H50; a test clone on the test machines
 - **S3D-ReportCompiler**
   - GitHub (`origin`): **synapticforge1/S3D-ReportCompiler** (`origin` reset 2026-10-26, read 2026-10-30)
   - registry / package name: JSR `@jrmarcum/s3d-reportcompiler` **and, since 2026-10-28, npm
@@ -116,6 +121,14 @@ namespace is tied to the account that verified it.
   - registry / package name: GHCR images / Artifact Hub listing: not part of the repo — whether they still
     exist is unmeasured (owner's)
   - left to do: —
+- **go4mini** (joined 2026-12-17, owner; letter C70)
+  - GitHub (`origin`): synapticforge1/go4mini (created 2026-12-17)
+  - registry / package name: none yet
+  - what it is: Go reimplemented in Go for the smallest binary; bytecode is WebAssembly plus its own
+    extensions, lowered to standard wasm for wasmrt and wazmrt; memory model is H48's option A
+  - licence: BSD 3-Clause naming "synapticforge1", as Go and TinyGo (owner, 2026-12-17; a deliberate
+    divergence from the floor, layout-and-packaging.md)
+  - left to do: a test clone on the test machines
 - **zailc**
   - GitHub (`origin`): synapticforge1/zailc (moved 2026-10-22; `origin` right)
   - registry / package name: none yet (release gate `closed`; 0.1.0 unreleased)
