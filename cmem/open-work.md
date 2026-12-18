@@ -6,13 +6,14 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 ## Owner actions
 
 Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
-[archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md).
+[archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md),
+[archive/open-work-to-2026-12-17.md](archive/open-work-to-2026-12-17.md).
 
 - **2026-12-17, only on the drive** (every `main` equals GitHub's):
-  - binaryang `fix/defects-gaps`, 211 commits, 189 past GitHub's; 3 files uncommitted.
-  - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 4 commits.
-  - ProgrammingLanguageExamples `move-in`, 50 commits.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 9 paths (on `feat/o13-cli`).
+  - binaryang `fix/defects-gaps`, 212 commits, 190 past GitHub's; 3 files uncommitted.
+  - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 7 commits.
+  - ProgrammingLanguageExamples `move-in`, 50 commits, 45 files uncommitted.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 11 paths (on a work branch).
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own.
 - **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
@@ -41,13 +42,14 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   bytes in the budget — "set it at 8 bytes and properly note that in the contract with wazmrt".
   Contract v53 calls it a NOTIONAL cost. wasmrt stores 16, so it can hold about 2 times
   `--max-memory` in memories and tables and about 3 times with deep call stacks; wazmrt 2.)
-- **Waiting on rsxtk:** confirm C66 on 5.1.2 and close; re-measure C65. **On wazmrt:** its
+- **C71, rsxtk → wasmrt (2026-12-17):** on 5.1.2, a running frame's operand stack still grows
+  without a check, so a host with less memory than the budget can be aborted (H5); plus decode
+  offsets, an `fd_write` FAULT case and a licence item. Not answered yet. C66 is closed.
+- **Waiting on rsxtk:** re-measure C65. **On wazmrt:** its
   contract copy is v47; mirror v48 to v53 and build v49 to v51 (C64). **On binaryang:** the
   merge, release and tag it promised wasmrt (C67). **On loader-rs:** C68.
 - The register-machine design (C65, item 6) waits on the owner in wasmrt's session.
-- (Decided 2026-12-04, C64: wasmrt leads the shared contract from v48; notes that say "wazmrt
-  holds the pen" are history.)
-- rsxtk's switch to wasmrt waits on the owner (rsxtk's STATE).
+- rsxtk's switch to wasmrt is planned as its 1.1.0 (rsxtk's STATE); the release is the owner's.
 - wazmrt (`main` `256f795`): still unreleased, its side of H47 and C62. **Its STATE still says
   "H47 step 3 (a GC collector) to schedule"**, against the owner's decision of 2026-12-02.
 - H10: both runtimes done (labels to 4.2.0); left: wasmtk. H6: left: wasmtk's H6.5b.
@@ -59,8 +61,6 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   entry, `--max-gc-bytes`). (Decided 2026-12-02, step 3: no
   collector in the runtimes — a language brings its own; revisit only for a concrete reason.)
   wasmrt released all of it in 5.0.0; wazmrt has built steps 1 and 2 and not released them.
-- (Decided 2026-12-02, C59: the licensor is spelled "Jon Marcum". wasmtk changes its three
-  notices in its next session; binaryang's two quoting texts follow.)
 - **Unreleased in the runtimes:** the H47 budget and the two new refusals of C62 (over 100
   memories; subtype depth over 63). wasmrt 5.0.0 carries them; wazmrt's next release carries
   its side. Until both ship, the released runtimes differ on these.
@@ -73,12 +73,8 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   (`fb01312bf`, `504047ee1`, `371ed605d`, `0c9372318`). Still present 2026-12-02.
 - **binaryang 4.2.0's release page has no "Tested on" line** (read 2026-11-30; the page was made
   by the release flow on 2026-11-25). wasmrt 4.0.0's page has one.
-- (Decided 2026-11-30: loader-js's host module stays `host.js` with a type file, not `host.ts` —
-  it is a JavaScript project and the file is handed to the host system as it is. H39.)
 - **`synapticforge1.sln` in the workspace folder:** made by the editor's C# extension on
   2026-11-27, used by nothing; it lists only loader-dotnet's two projects. Safe to delete.
-- (Decided 2026-11-27: "push" goes to the branch only, "merge to main" merges, pushes `main`, then
-  deletes the work branch; every project; record branches stay. Rule 12, letters C54 and H44.)
 - **Six loaders have had no session since 2026-11-12** (-dart, -dotnet, -go, -py, -rs, -v; -jvm
   and -c none since 11-24). Waiting there: the review standard (H37), the memory guide (H38), the
   testing tiers (H40), the letter format and location (H41, H42), the scratch rule (H43), the
@@ -95,8 +91,6 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
 - **H19:** only the GitHub Support requests for old commits served by hash — wasmtk (now three
   rewrites), wazmrt, loader-dotnet and zilc have theirs drafted; zailc's is open; binaryang's can
   name both purges.
-- (Decided 2026-12-02: the memory model for wasic and zail is Goose's ideas where TypeScript's
-  rules allow and a heap for the rest — letter H48. Its answers feed the question below.)
 - **zailc's direction changed (owner, 2026-12-10, zailc DD-52): the zail language is retired.**
   zailc archived DD-42 and DD-44 to DD-47. H48 now concerns wasic alone, and the I17 question
   below no longer involves zailc: to confirm with the owner, then close I17. Older notes in this
@@ -110,19 +104,11 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   (b) the numeric-ID register with its spec-overlap list (`../../binaryang/cmem/working-rules.md:250`)
   — it matters wherever IDs cross a boundary (wasmtk, the runtimes, the loaders). If either binds
   every repo, it goes in `working-rules.md` with a 🔒 and a letter.
-- (Closed 2026-10-23: rsxtk's `Cargo.toml` maintainer email is allowed — rsxtk publishes to
-  crates.io, 34 versions; the earlier "publishes nowhere" was this memory's error.)
 - **Personal drive paths already on GitHub** (letter H18; decided 2026-10-22: purge history in
   every repo). **✅ Done 2026-10-30** — H18 closed: every repo purged, binaryang's binary blobs
   included; the GitHub Support requests (above) are what is left.
   **Binaries carry paths too** (binaryang's `.wasm` benchmarks, wasmtk's `fib-zig_mod.wasm`
   DWARF) — the scan rule includes them (working-rules § Records).
-- (Closed 2026-10-26 evening: 🔒 "the maintainer address can carry to every repo" — one committed
-  `cmem/` note naming the maintainer contact is allowed everywhere; working-rules § Records; H28.)
-- (Closed 2026-10-28: **the repos added 2026-10-26 are under the floor** — letter H26 closed by
-  the workspace after verifying each answer: pull lines, ★ blocks, path tests, X10/X11/X12/X14/X17
-  closed, every repo on one exFAT recipe (H16 closed, P7 converged), pushes done. Left in their own
-  rows: zilc's INDEX 11.5 KB (X15); zailc's record of the zilc/zailc re-split (C22/C24).)
 - Remaining interop §5 calls: spelling adoption deadline, per-kind exit-code table. (The attribution
   of wasmrt commit `c9c447f3` — `7ce0dcd2` before its rewrite — was confirmed by the owner
   2026-09-20, wazmrt `interop.md:1207`.)

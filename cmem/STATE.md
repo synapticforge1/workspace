@@ -13,14 +13,14 @@ Updated: 2026-12-17, after a sweep of all 22 repos
 - **wasmrt released 5.1.0 to 5.1.2** (2026-12-17; 5.1.2 read back: tag, three crates, page): rsxtk's findings
   (C66, a security finding among them), the C65 speedups, `--preload` (C68), contract v49 to v53.
 - **ProgrammingLanguageExamples joined (owner, 2026-12-17; H50):** Rosetta Code tasks in 25 languages. Its work
-  is on `move-in` (50 commits, drive only, nothing uncommitted); GitHub's `main` holds the first commit only.
+  is on `move-in` (50 commits, drive only, 45 files uncommitted); GitHub's `main` holds the first commit only.
 - **zailc changed direction (owner, 2026-12-10): the zail language is retired**; zailc is compiler technology
   for C, C++ and Zig. Its work is on `chore/direction-2026-12-10` (4 commits, drive only). H48 concerns wasic alone.
 - Which projects follow the newer rules (H37 to H46): open-work.md. Six loaders: no session since 2026-11-10.
 - binaryang: `fix/defects-gaps` is 210 commits, drive only past the 22 on GitHub (`opt/below-upstream` folded
   in). Its promised merge, release and tag for wasmrt (C67) have not happened.
-- C66: rsxtk verified the first fixes on 5.1.1 and found two more (H3, H4); wasmrt fixed them in 5.1.2. rsxtk
-  confirms and closes. Owner, 2026-12-17: a table entry stays 8 bytes in the budget, a notional cost (v53).
+- **rsxtk closed C66** (all five findings verified on wasmrt 5.1.2) and opened **C71**: one more hardening gap (a
+  running frame's operand stack can abort the host) and three smaller items. rsxtk plans its switch as 1.1.0.
 - The contract: wasmrt leads (C64), at v53; **wazmrt's copy is still v47** (no session since 2026-12-04).
 - H47: wasmrt released it (5.0.0). wazmrt built steps 1 and 2, unreleased, as is its side of C62; its STATE
   still lists a collector "to schedule" against the owner's step 3 decision (no collector in the runtimes).
