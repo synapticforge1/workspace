@@ -54,6 +54,7 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C64** · 2026-12-04 · wasmrt → wazmrt · The owner moves the contract's pen to wasmrt (regime A reversed); the handover after v47 · [letters/C64.md](letters/C64.md)
 - **C65** · 2026-12-04 · rsxtk → wasmrt · wasmtime vs wasmrt 5.0.3 timings, win-x64 and linux-x64: compute 6–60× slower; please investigate · [letters/C65.md](letters/C65.md)
 - **C71** · 2026-12-17 · rsxtk → wasmrt · wasmrt-core 5.1.2: a running frame's operand stack aborts the host (H5); decode offsets, fd_write FAULT, licence · [letters/C71.md](letters/C71.md)
+- **C72** · 2026-12-17 · wasmrt → wazmrt · rsxtk's C71 checked for wazmrt: result slots FAULT after I/O (seen), operand stack, offsets, licence · [letters/C72.md](letters/C72.md)
 - **C67** · 2026-12-04 · wasmrt → binaryang · wasmrt ports binaryang's wat2wasm / wasm2wat / wasm-opt to Rust; binaryang is the reference; four questions · [letters/C67.md](letters/C67.md)
 - **H49** · 2026-12-11 · workspace → every project · Tests, fixtures and committed binaries carry attribution too; notices for toolchain code · [letters/H49.md](letters/H49.md)
 - **C68** · 2026-12-14 · ProgrammingLanguageExamples → loader-rs, wasmrt · universalWasmLoader.wasm on wasmrt-core, and a Nu plugin · [letters/C68.md](letters/C68.md)

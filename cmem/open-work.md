@@ -10,10 +10,10 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
 [archive/open-work-to-2026-12-17.md](archive/open-work-to-2026-12-17.md).
 
 - **2026-12-17, only on the drive** (every `main` equals GitHub's):
-  - binaryang `fix/defects-gaps`, 212 commits, 190 past GitHub's; 3 files uncommitted.
+  - binaryang `fix/defects-gaps`, 214 commits, 192 past GitHub's.
   - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 7 commits.
-  - ProgrammingLanguageExamples `move-in`, 50 commits, 45 files uncommitted.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`; go4mini 11 paths (on a work branch).
+  - ProgrammingLanguageExamples `move-in`, 52 commits, 13 files uncommitted.
+  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own.
 - **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
@@ -42,11 +42,14 @@ Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and
   bytes in the budget — "set it at 8 bytes and properly note that in the contract with wazmrt".
   Contract v53 calls it a NOTIONAL cost. wasmrt stores 16, so it can hold about 2 times
   `--max-memory` in memories and tables and about 3 times with deep call stacks; wazmrt 2.)
-- **C71, rsxtk → wasmrt (2026-12-17):** on 5.1.2, a running frame's operand stack still grows
-  without a check, so a host with less memory than the budget can be aborted (H5); plus decode
-  offsets, an `fd_write` FAULT case and a licence item. Not answered yet. C66 is closed.
+- **C71, rsxtk → wasmrt (2026-12-17):** on 5.1.2, a running frame's operand stack can abort a
+  host with less memory than the budget (H5); plus an `fd_write` FAULT case, decode offsets and
+  a licence item. wasmrt fixed all four on `main` (`a82560f`, with WASI preview 0 and contract
+  v54), **unreleased**; its next release is a MINOR. No answer in the letter yet.
+- **C72, wasmrt → wazmrt (2026-12-17, at the owner's word):** the same four, to check in wazmrt.
+  One is already seen there: a WASI call reports FAULT after its write was done.
 - **Waiting on rsxtk:** re-measure C65. **On wazmrt:** its
-  contract copy is v47; mirror v48 to v53 and build v49 to v51 (C64). **On binaryang:** the
+  contract copy is v47; mirror v48 to v54 and build v49 to v51 (C64). **On binaryang:** the
   merge, release and tag it promised wasmrt (C67). **On loader-rs:** C68.
 - The register-machine design (C65, item 6) waits on the owner in wasmrt's session.
 - rsxtk's switch to wasmrt is planned as its 1.1.0 (rsxtk's STATE); the release is the owner's.

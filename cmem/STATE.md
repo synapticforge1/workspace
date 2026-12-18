@@ -13,21 +13,21 @@ Updated: 2026-12-17, after a sweep of all 22 repos
 - **wasmrt released 5.1.0 to 5.1.2** (2026-12-17; 5.1.2 read back: tag, three crates, page): rsxtk's findings
   (C66, a security finding among them), the C65 speedups, `--preload` (C68), contract v49 to v53.
 - **ProgrammingLanguageExamples joined (owner, 2026-12-17; H50):** Rosetta Code tasks in 25 languages. Its work
-  is on `move-in` (50 commits, drive only, 45 files uncommitted); GitHub's `main` holds the first commit only.
+  is on `move-in` (52 commits, drive only, 13 files uncommitted); GitHub's `main` holds the first commit only.
 - **zailc changed direction (owner, 2026-12-10): the zail language is retired**; zailc is compiler technology
   for C, C++ and Zig. Its work is on `chore/direction-2026-12-10` (4 commits, drive only). H48 concerns wasic alone.
 - Which projects follow the newer rules (H37 to H46): open-work.md. Six loaders: no session since 2026-11-10.
 - binaryang: `fix/defects-gaps` is 210 commits, drive only past the 22 on GitHub (`opt/below-upstream` folded
   in). Its promised merge, release and tag for wasmrt (C67) have not happened.
-- **rsxtk closed C66** (all five findings verified on wasmrt 5.1.2) and opened **C71**: one more hardening gap (a
-  running frame's operand stack can abort the host) and three smaller items. rsxtk plans its switch as 1.1.0.
-- The contract: wasmrt leads (C64), at v53; **wazmrt's copy is still v47** (no session since 2026-12-04).
+- C71 (rsxtk → wasmrt: one more hardening gap and three smaller items on 5.1.2): wasmrt fixed all four on `main`,
+  **unreleased**, no answer in the letter yet. **C72:** wasmrt passes the same four to wazmrt to check.
+- The contract: wasmrt leads (C64), at v54; **wazmrt's copy is still v47** (no session since 2026-12-04).
 - H47: wasmrt released it (5.0.0). wazmrt built steps 1 and 2, unreleased, as is its side of C62; its STATE
   still lists a collector "to schedule" against the owner's step 3 decision (no collector in the runtimes).
 - wasmtk (`main` `5e0bc79`, 2026-12-15): C59, H44 and H46 done; no H48 answer yet; C69 is its draft for a 4.0.0.
 - H49 (tests and committed binaries carry attribution; every project): wasmrt done, the first. C68
   (ProgrammingLanguageExamples → loader-rs, wasmrt): wasmrt answered its part; loader-rs has not.
-- LeptonPad is at 2.16.4 (pages not read: private). 38 items are open. Bun 1.4.5 is installed (rule 10).
+- LeptonPad is at 2.16.4 (pages not read: private). 39 items are open. Bun 1.4.5 is installed (rule 10).
 - Test machines (machine-setup.md, platforms.md). Owner: UTM on the Intel Mac; `win-x64` only on the Windows
   laptop; Linux distros as containers on one Ubuntu guest. zilc's stage check passes there (C53, zilc to close).
 - 2026-11-28, the JDK (owner): **Temurin 25 with `--release 17`**. Both Macs moved from 27 to
