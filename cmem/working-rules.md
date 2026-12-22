@@ -32,7 +32,7 @@ and the recommended floor is stated; the owner decides whether to unify
   Owner-directed exceptions are logged with the date in BOTH repos' memory.
   - 2026-12-22, from the wasmtk session (owner: "please answer C59 and H12", then "commit"): one
     commit here holding only wasmtk's answers in `letters/C59.md` and `letters/H12.md`, and this
-    line; nothing else uncommitted here was touched or staged. Logged in wasmtk's `working-rules.md`.
+    line; nothing else uncommitted here was touched or staged. Pushed (owner: "push"). Logged in wasmtk's `working-rules.md`.
 - **Messages go through a file**: `git commit -F <file>` / `git merge --no-ff -F <file>`, the file
   written with `Write`. Never a heredoc, never a double-quoted `-m` (backticks ran as command
   substitution in a merge message). `-F -` does not read stdin on this machine.
