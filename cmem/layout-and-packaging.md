@@ -48,6 +48,8 @@ Compiled 2026-09-20. Where the siblings disagree, the disagreement is named and 
   the year stays the year of first publication.
   **Exception, go4mini** (owner, 2026-12-17, its DD-16; letter C70): `LICENSE` is BSD 3-Clause naming
   "synapticforge1", to match Go and TinyGo, not the MIT text, the triad or "Jon Marcum".
+  **Exception, ProgrammingLanguageExamples** (owner, 2026-12-18; its H49 answer): the examples are GFDL 1.3,
+  as Rosetta Code's share-alike requires; only its `scripts/` carry MIT and "Jon Marcum".
 - **Third-party code**: "looking at" is free; copying or porting needs the Adoption Checklist and a
   Component Ledger entry first (`third_party/LICENSES.md`). A compliant repository is not a
   compliant distribution — check what the build installs.

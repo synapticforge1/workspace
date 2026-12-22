@@ -5,17 +5,26 @@ stays in the owning repo. Created 2026-09-20; owner decisions of the same date f
 
 ## Owner actions
 
-Measured 2026-12-17, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
+Measured 2026-12-22, every repo against GitHub (`ls-remote`). Earlier closed and decided items:
 [archive/open-work-to-2026-11-20.md](archive/open-work-to-2026-11-20.md),
 [archive/open-work-to-2026-12-17.md](archive/open-work-to-2026-12-17.md).
 
-- **2026-12-17, only on the drive** (every `main` equals GitHub's):
-  - binaryang `fix/defects-gaps`, 214 commits, 192 past GitHub's.
+- **2026-12-22, only on the drive** (every `main` equals GitHub's):
+  - workspace `main`, 1 commit from another session (`59580c9`, an H49 answer) plus this sweep.
+  - binaryang `fix/defects-gaps`, 227 commits, 3 past GitHub's (it was pushed since 2026-12-17).
   - zailc `chore/direction-2026-12-10`, 4 commits. rsxtk `review/wasmrt-switch`, 7 commits.
-  - ProgrammingLanguageExamples `move-in`, 52 commits, 13 files uncommitted.
-  - Uncommitted: wazmrt `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
+  - ProgrammingLanguageExamples `move-in`, 58 commits; about 2,460 paths uncommitted (749
+    deleted, 213 changed, 1,500 new: a conversion in progress in its session).
+  - Uncommitted: wasmrt 19 files (source and CHANGELOG; a release being prepared?); wazmrt
+    `cmem/STATE.md`; loader-dotnet `cmem/working-rules.md`.
   - S3D holds one stash ("trial: table rewrite in progress", on `trial/native-render`).
   - Each project commits and pushes its own.
+- **Bun 1.5.0 is installed on the dev machine** (seen 2026-12-22). Rule 10: every Bun notation
+  names the latest installed version. loader-js is on 1.5.0 (`27729ba`); the others name 1.4.5
+  and move in their next sessions.
+- **ProgrammingLanguageExamples' licence** (its H49 answer, 2026-12-18, owner chose each item): the
+  examples are GFDL 1.3, required by Rosetta Code's share-alike; `scripts/` is MIT, "Jon
+  Marcum". A second exception to the floor's licence, beside go4mini's. Not yet on GitHub.
 - **go4mini joined** (owner, 2026-12-17; C70, closed by go4mini): in projects.md. To do when the test
   machines are next set up: its test clone. (Owner, 2026-12-17, on its memory model: "it is like
   wasic's two parts" — the same two-part shape as wasic's under H48; no divergence row opened.)
