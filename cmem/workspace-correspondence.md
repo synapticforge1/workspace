@@ -60,3 +60,4 @@ items addressed to it. One file per item, in [letters/](letters/). Closed items:
 - **C68** · 2026-12-14 · ProgrammingLanguageExamples → loader-rs, wasmrt · universalWasmLoader.wasm on wasmrt-core, and a Nu plugin · [letters/C68.md](letters/C68.md)
 - **C69** · 2026-12-15 · wasmtk → the ten loaders · DRAFT, for 4.0.0: an exported `number` is `f64` (no `s32`); the fixtures re-stamp · [letters/C69.md](letters/C69.md)
 - **H50** · 2026-12-17 · workspace → ProgrammingLanguageExamples · It joins the workspace: the every-project letters, platforms, licence · [letters/H50.md](letters/H50.md)
+- **C74** · 2026-12-23 · wasmtk → binaryang · binaryang 4.2.0: at shrink level 1 or 2, two values left on the stack come out swapped or lost (silent) · [letters/C74.md](letters/C74.md)

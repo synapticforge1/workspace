@@ -36,6 +36,10 @@ and the recommended floor is stated; the owner decides whether to unify
   - 2026-12-22, from the wasmtk session (owner: "commit, and include the H49 answer in workspace"): one
     commit here holding only wasmtk's answer in `letters/H49.md` and this line; the other uncommitted
     answers in that file were left unstaged. Pushed (owner: "push"). Logged in wasmtk's `working-rules.md`.
+  - 2026-12-23, from the wasmtk session (owner: "write a letter to binaryang requesting a fix"): `letters/C74.md`
+    written, with its line in `workspace-correspondence.md` and this line. Then (owner: "yes, commit and push
+    both") one commit here holding only those three things, pushed; the other uncommitted files, and the
+    other uncommitted lines in `workspace-correspondence.md`, were left unstaged. Logged in wasmtk's `working-rules.md`.
 - **Messages go through a file**: `git commit -F <file>` / `git merge --no-ff -F <file>`, the file
   written with `Write`. Never a heredoc, never a double-quoted `-m` (backticks ran as command
   substitution in a merge message). `-F -` does not read stdin on this machine.
